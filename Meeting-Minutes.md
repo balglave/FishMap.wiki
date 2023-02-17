@@ -9,6 +9,12 @@
 
 ### Success criteria
 
+## Extra questions
+
+- Who are the authors ?
+- Who's the cph ?
+- Which License ? Under which name ?
+
 ## Agenda
 
 
