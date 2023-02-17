@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 # 2023-02-27 - KickOff Meeting
 
