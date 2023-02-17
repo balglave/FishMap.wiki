@@ -1,5 +1,10 @@
 # Key Dates
 
+- 27 February, 13h30-16h30 - KickOff - Swann, Sébastien, (Florence ?)
+- dev
+- 27 March, 13h30-16h30 - Final delivery
+
+
 # Steps
 
 ## M1 - Create package structure
