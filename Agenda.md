@@ -4,6 +4,7 @@
 
 - 27 February, 14h30-17h30 - KickOff - Swann, Sébastien, (Florence ?)
 - dev
+- 13 March, 16h00 - 17h00 - Point intermédiaire
 - 27 March, 13h30-16h30 - Final delivery
 
 
