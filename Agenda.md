@@ -2,7 +2,7 @@
 
 > 15 days (+ 5 junior days)
 
-- 27 February, 13h30-16h30 - KickOff - Swann, Sébastien, (Florence ?)
+- 27 February, 14h30-17h30 - KickOff - Swann, Sébastien, (Florence ?)
 - dev
 - 27 March, 13h30-16h30 - Final delivery
 
