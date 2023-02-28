@@ -12,17 +12,45 @@
 
 ## M1 - Create package structure
 
-## M2 - Convert scripts to flats
+Delivery: _28 Feb._
 
-### M2.1 - Create a main usage flat Rmd
+- pkgdown, codecov, CI, structure du package
+
+## M2 - Make sure current scripts work
+
+- Execute all scripts
+- Get outputs of each step => drived by `source()`
+- Validation that outputs on our machine are the same outputs on the client machine
+    - `set.seed()` may help to reproduce outputs
+- Need to define the precision accepted by outputs
+- Outputs are the targets of our future unit tests
+
+## M3 - Convert scripts to flats
+
+- {fusen} 
+- doc to explain the different steps
+    + Client can help to define sentences in the vignettes and functions
+- Unit tests
+
+=> Driven by `source()`. About a flat by "source".
+
+### M3.1 - About a flat by source
+
+- Unit test
+- Usage tests
+- Store function outputs in external folder
+
+### M3.2 - Create a main usage flat Rmd
 
 - Follow "main.R" to create a flat file which will only contain examples of use
    + Functions will be stored, documented and tested in thematic flat files
 
-### M2.2 
+### M3.3 - Usage tests on a second fish species
 
-- Identify which script to start from...
+## M4 - Create Rmd skeleton to include/present the full analysis
 
-## Create Rmd skeleton to include/present the full analysis
+_optional_
 
-## Improve maps creation
+## M5 - Improve maps creation
+
+_optional_
