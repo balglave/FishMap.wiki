@@ -18,6 +18,9 @@ Delivery: _28 Feb._
 
 ## M2 - Make sure current scripts work
 
+Nb days: 1 day
+Delivery: _28 Feb_
+
 - Execute all scripts
 - Get outputs of each step => drived by `source()`
 - Validation that outputs on our machine are the same outputs on the client machine
@@ -36,16 +39,24 @@ Delivery: _28 Feb._
 
 ### M3.1 - About a flat by source
 
+Nb days: 3
+Delivery: _6 March_
+
 - Unit test
 - Usage tests
 - Store function outputs in external folder
 
 ### M3.2 - Create a main usage flat Rmd
 
+Nb days: 1
+Delivery: _8 March_
+
 - Follow "main.R" to create a flat file which will only contain examples of use
    + Functions will be stored, documented and tested in thematic flat files
 
 ### M3.3 - Usage tests on a second fish species
+
+Nb days: 1
 
 ## M4 - Create Rmd skeleton to include/present the full analysis
 
