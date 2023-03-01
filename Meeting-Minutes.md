@@ -10,86 +10,87 @@
 - Baptiste Alglave, postdoc Seattle
 - Juliette, CDD Ifremer
 
-## Présentation du fonctionnement de ThinkR
 
-- Slides kickoff_fr.Rmd
-	- Tour du GitLab
-	- Première issue à valider avec le client
+## Presentation of ThinkR's functioning
+
+- Slides kickoff_en.Rmd
+	- Tour of the GitLab
+	- First issue to validate with the client
 
 - Wiki: https://github.com/balglave/FishMap/wiki
-- [ ] case à cocher 
+- [ ] checkbox 
 
-- Section de validation pour les sections complètes, pour les utilisateurs
-- Formation N2: https://thinkr.fr/formation-au-logiciel-r/creation-de-packages-r/
+- Validation section for complete sections, for users
+- N2 training: https://thinkr.fr/formation-au-logiciel-r/creation-de-packages-r/
 
-## Rappel du contexte - client
+## Background - client
 
 
-- Aménagement de l'espace marin: compromis entre les différentes activités en mer. Besoin de connaissance de la distribution des espèces dans l'espace et le temps.
-- Données scientifiques rare et hors-saison
-- Données de déclaration des pêcheurs: logbook
-    - Croisé avec les données VMS
-    - Plusieurs flotilles (fleets) dans les data VMS = Plusieurs sous-groupes de navires
-- Modèle: Prise en compte de la différence de résolution spatiale et temporelle des données
-- Optimisation des paramètres du modèle par des méthodes de différenciation automatique par le package TMB
-    - Peut-être des problèmes d'installation du package {TMB} ?
-        - Documenter l'info dans le README
-        - Peut-être des problèmes dans l'intégration continue selon les OS
-            - Compilateur C++ (Rtools + lien entre TMB et Rtools)
+- Marine spatial planning: trade-off between different activities at sea. Need for knowledge of species distribution in space and time.
+- Scientific data rare and off-season
+- Fishermen's declaration data: logbook
+    - Crossed with VMS data
+    - Multiple fleets in VMS data = Multiple subgroups of vessels
+- Model: Taking into account the difference in spatial and temporal resolution of the data
+- Optimization of the model parameters by automatic differentiation methods by the TMB package
+    - Maybe problems with the installation of the {TMB} package?
+        - Document the info in the README
+        - Maybe problems in continuous integration depending on OS
+            - C++ compiler (Rtools + link between TMB and Rtools)
             - https://github.com/kaskr/adcomp/wiki
-            - installation : https://github.com/kaskr/adcomp/wiki/Download
-    - Peut-être des problèmes pour inclure {TMB} dans un package R
-        - Peut-être besoin de {TMBTools}: 
+            - installation: https://github.com/kaskr/adcomp/wiki/Download
+    - Maybe problems to include {TMB} in a R package
+        - Maybe need {TMBTools}: 
             - https://github.com/kaskr/TMB_contrib_R
             - https://github.com/mlysy/TMBtools
-- Production de cartes en sortie du modèle
-- Perspectives: potentiellement utiliser le package sur des données qui ne sont pas de la pêcherie
+- Production of maps as output from the model
+- Prospects: potentially use the package on non-fisheries data
 
-### Structure du code
+### Code structure
 
-- "main.R": script principal qui appelle les autres codes
-    - samp_process: On peut le changer ou pas. 0 par défaut car plus rapide. Doit être == 1 pour créer la carte eta
-    - l_131: Fit_model = valeurs par défaut
-    - l_155 fait par tmb
-    - l_170: TMB::compile compile le cpp si il n'est pas déjà détecté
+- main.R": main script that calls the other codes
+    - samp_process: can be changed or not. 0 by default because faster. Must be == 1 to create the map eta
+    - l_131: Fit_model = default values
+    - l_155 made by tmb
+    - l_170: TMB::compile compiles the cpp if it is not already detected
 
-- report$S_p : les data qui vont servir pour réaliser les cartes
-- eta: distribution de l'effort de pêche
-- En sortie: 
-    - Des cartes : des fonctions pour faire des cartes
-    - Des sorties de modèles: report et SD
+- report$S_p: the data that will be used to create the maps
+- eta: effort distribution
+- In output: 
+    - Maps: functions to make maps
+    - Model outputs: report and SD
 
-- Dans le code, il y a plusieurs blocs définir, mais il ne faut pas hésiter à modifier si cela parait pertinent
+- In the code, there are several blocks defined, but do not hesitate to modify if it seems relevant
 
-## Vérification qu'on a tout ce qu'il faut
+## Verification that we have everything we need
 
-- Jeu de données : 
-    - anonymisé (position des bateaux modifiées)
-    - 3-4 mois 2018 (oct-dec), golfe de Gascogne
-    - jeu de donnée très réduit comparé au cas d
-    - 'usage réel
-    - study_domain.Rdata : domaine spatial utilisé pour créer le mesh irrégulier
-- Les data, les reprex pour les tests unitaires, les accès, ...
+- Data set : 
+    - Anonymized (boat positions changed)
+    - 3-4 months 2018 (Oct-Dec), Bay of Biscay
+    - very small dataset compared to real use case
+    - real use case
+    - study_domain.Rdata : spatial domain used to create the irregular mesh
+- Data, reprex for unit tests, accesses, ...
 
-## Critères de succès de la mission - client
+## Mission success criteria - customer
 
-- Le package peut être utilisé par des gens qui ne mettent pas le nez dans les stats
-- La seule contrainte, c'est que les utilisateurs mettent leurs données sous le format spécifié par le package => "data-raw/Solea_solea"
-    - On est content si ça marche pour une autre espèce dans le Golfe de Gascogne
-- Si le package réussi à reproduire les sorties actuelles, avec les données actuelles, en faisant appel à `library(FishMap)`, on est content
-    - Package installé depuis GitHub sur Linux et Windows
-    - Pas de vocation à le mettre sur le CRAN, mais le plus possible prêt
-- Baptiste et Juliette puissent reprendre le développement après la livraison (on ne fait pas une formation déguisé - doc + tests équivalent N2 ThinkR)
-- ThinkR n'a pas a changer d'aire géographique, mais le package prend en compte que plus tard, on pourra tester d'autres zones géographiques
-- A long terme, une fonction haut-niveau qui se présente comme : `Y ~ cov1 + cov2`
-    - Aujourd'hui, la matrice de covariable se fait dans un autre projet
-    - exemple : https://www.tidymodels.org/start/models/
+- The package can be used by people who don't put their nose in stats
+- The only constraint is that users put their data in the format specified by the package => "data-raw/Solea_solea"
+    - We are happy if it works for another species in the Bay of Biscay
+- If the package succeeds in reproducing the current output, with the current data, by calling `library(FishMap)`, we are happy
+    - Package installed from GitHub on Linux and Windows
+    - No vocation to put it on the CRAN, but as much as possible ready
+- Baptiste and Juliette can take over the development after the delivery (we don't do a disguised training - doc + tests equivalent N2 ThinkR)
+- ThinkR does not have to change geographical area, but the package takes into account that later, we can test other geographical areas
+- In the long run, a high-level function that looks like: `Y ~ cov1 + cov2`
+    - Today, the covariate matrix is done in another project
+    - example: https://www.tidymodels.org/start/models/
 
 ## Extra questions
 
 - Which language for written communication ?
-    - Package: tout en anglais + Commit
-    - Repository en anglais : Issue + Wiki + CR
+    - Package: all in English + Commit
+    - Repository in English: Issue + Wiki + CR
 - Who do I assign to validation ?
     - Baptiste, Juliette
 - Who do I assign to blocked issues ?
@@ -97,37 +98,39 @@
 - Who are the authors ?
     - Juliette : ORCID :
     - Baptiste : ORCID : 0000-0001-6263-1447
-- Who's the cph ?  => Un ticket à ouvrir
-    - Financeurs dans le fichier DESCRIPTION
-    - Financeurs dans le Readme
+- Who's the cph ? => A ticket to open
+    - Funders in the DESCRIPTION file
+    - Funders in the Readme
 - Which License ? Under which name ? 
-    - **MIT**
-- Un compte dev pour Cervan sur GitHub
-    -  OK
+    - MIT**
+- A dev account for Cervan on GitHub
+    - OK
 - Code coverage : codecov
-    - Sûrement OK: https://app.codecov.io/github/balglave/FishMap/commits
-        - En attente de vraies fonctions
+    - Surely OK: https://app.codecov.io/github/balglave/FishMap/commits
+        - Waiting for real features
 - Data: 
-    - Il existe des codes pour passer de la données brutes, vers les formats de données du package
-- Reprise du dev du package: 
+    - There are codes to pass from raw data, to the package data formats
+- Resumption of the dev of the package: 
     - Baptiste, Juliette
-- Quels sont les fichiers de sorties ?
-    - Le code actuel est fonctionnel chez Baptiste et Juliette
+- What are the output files?
+    - The current code is functional at Baptiste and Juliette
 
-## Rappel de l'agenda
+## Reminder of the agenda
 
-- Rappeler les dates de la mission et s'assurer avec le client que c'est ok, qu'il sera disponible tous les jours de la mission parce qu'on va le solliciter beaucoup.
-- Définir des réunions de livraisons intermédiaires
-- Proposer une réunion en milieu de projet
+- Remind the client of the dates of the mission and make sure that he will be available every day of the mission because he will be asked to do a lot.
+- Define intermediate delivery meetings
+- Propose a meeting in the middle of the project
 
-## Par quoi on commence ?
+## Where do we start?
 
-- Définir avec le client le titre des deux premiers tickets que l'on va traiter lors de notre prochain créneau
-    - Fichier data intermédiaires avec le scripts + data existant, pour utiliser comme base de test
-    - Chaque fichier sourcé en premier pour tester + documenter
+- Define with the client the title of the first two tickets that we will process during our next slot
+    - Intermediate data file with existing scripts + data, to use as a test base
+    - Each file sourced first to test + document
 
 
-# 2023-02-17 - Set up project
+
+
+Translated with www.DeepL.com/Translator (free version)# 2023-02-17 - Set up project
 
 - Set up project overview
 - Set up Wikis
