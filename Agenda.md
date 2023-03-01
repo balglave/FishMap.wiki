@@ -28,6 +28,11 @@ Delivery: ~28 Feb~ _1st March_
 - Need to define the precision accepted by outputs
 - Outputs are the targets of our future unit tests
 
+:warning: 
+
+- Installation requires packages that are not on CRAN: {INLA} and deps.
+- Model fit is quite long and reduce dev efficiency
+
 ## M3 - Convert scripts to flats
 
 - {fusen} 
