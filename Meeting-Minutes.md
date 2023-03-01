@@ -1,3 +1,13 @@
+# 2023-03-01 - Intermediate meeting
+
+- We managed to output graphs: that's a good point
+- We presented how to validate tickets ousing the board
+- We discussed how to accelerate the calculations of the modek
+    + During compile, use `TMB::compile(here::here("inst/model.cpp"))`. That may not help a lot.
+    + Use `samp_process = 0` to highly accelerate, but that will make impossible to generate `eta` graphs.
+=> Baptiste is OK to use this config during check tests
+
+
 # 2023-02-27 - KickOff - FishMap
 
 ## Participants
