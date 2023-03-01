@@ -12,14 +12,14 @@
 
 ## M1 - Create package structure
 
-Delivery: _28 Feb._
+:heavy_check_mark: Delivery: _28 Feb._
 
 - pkgdown, codecov, CI, structure du package
 
 ## M2 - Make sure current scripts work
 
 Nb days: 1 day
-Delivery: _28 Feb_
+Delivery: ~28 Feb~ _1st March_
 
 - Execute all scripts
 - Get outputs of each step => drived by `source()`
