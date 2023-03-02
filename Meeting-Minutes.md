@@ -1,3 +1,21 @@
+# 2023-03-02 - Complementary information
+
+Information from Baptiste (Issue #10):  
+
+I modified the main codes to make it faster. It is in 'client' branch. [link](https://github.com/balglave/FishMap/blob/0f327801e81c1c8f99dcff041d7c16716c7ea49a/dev/r_scripts_orig/main.R)
+
+The model now runs in 2min30 (I only run nlminb, sdreport can be left appart).
+
+To do so, I:
+
+- reduced the time span to only 1 month (should be enough for validation)
+- reduce the mesh size (k = 0.25 now) --> this is equivalent to reducing the spatial extent. I only reduce the number of knots at which the spatial random effect is computed.
+- skipped the sdreport step. This is a step for computing standard deviations and they are not required in the codes.
+
+Let me know if this ok.
+
+- Otherwise another possibility is to limit the number of iteration in optimization without looking at model convergence. This is the maxit argument in nlminb. You can reduce it to 50 or 10.
+
 # 2023-03-01 - Intermediate meeting
 
 - We managed to output graphs: that's a good point
