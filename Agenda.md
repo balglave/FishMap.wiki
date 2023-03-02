@@ -19,7 +19,7 @@
 ## M2 - Make sure current scripts work
 
 Nb days: 1 day
-Delivery: ~28 Feb~ _1st March_
+Delivery: ~28 Feb~ ~1st March~ 2nd March
 
 - Execute all scripts
 - Get outputs of each step => drived by `source()`
@@ -32,6 +32,7 @@ Delivery: ~28 Feb~ _1st March_
 
 - Installation requires packages that are not on CRAN: {INLA} and deps.
 - Model fit is quite long and reduce dev efficiency
+- Change R script: Reduce time period and spatial precision to allow small unit tests and examples. (Issue #10)
 
 ## M3 - Convert scripts to flats
 
