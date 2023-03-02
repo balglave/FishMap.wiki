@@ -39,7 +39,10 @@ Delivery: ~28 Feb~ ~1st March~ 2nd March
 - {fusen} 
 - doc to explain the different steps
     + Client can help to define sentences in the vignettes and functions
+    + Documentation explains how we created the toy examples (reduced datasets, and why ?) => Issue #10
 - Unit tests
+    + There is a env. variable that retrieve target outputs from an external directory to allow testing, with running the model everytime (#10)
+    + There is a env. variable that allows to manually launch unit tests, that includes model fit (#10)
 
 => Driven by `source()`. About a flat by "source".
 
