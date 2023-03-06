@@ -19,7 +19,7 @@
 ## M2 - Make sure current scripts work
 
 Nb days: 1 day
-Delivery: ~28 Feb~ ~1st March~ 2nd March
+:heavy_check_mark: Delivery: ~28 Feb~ ~1st March~ ~2nd March~ ~6 March~
 
 - Execute all scripts
 - Get outputs of each step => drived by `source()`
@@ -46,7 +46,21 @@ Delivery: ~28 Feb~ ~1st March~ 2nd March
 
 => Driven by `source()`. About a flat by "source".
 
-### M3.1 - About a flat by source
+### M3.1- Create a main usage flat Rmd
+
+Nb days: 2
+Delivery: _8 March_
+
+=> Transform main.R => flat of examples => complete vignette
+=> Tansform each chunk as a big function, with saved outputs (rds), and add a unit test
+
+- les sources dans "inst/" pour faire du `source(system.file(package = "FishMap"))`
+    + Transformer "main.R" en conséquence, pour qu'il soit toujours fonctionnel
+- Follow "main.R" to create a flat file => 3-4 parties following existing divisions
+   + Each part is a function
+   + Functions will be stored, documented and tested in thematic flat files
+
+### M3.2- About a flat by source
 
 Nb days: 3
 Delivery: _6 March_
@@ -55,13 +69,7 @@ Delivery: _6 March_
 - Usage tests
 - Store function outputs in external folder
 
-### M3.2 - Create a main usage flat Rmd
 
-Nb days: 1
-Delivery: _8 March_
-
-- Follow "main.R" to create a flat file which will only contain examples of use
-   + Functions will be stored, documented and tested in thematic flat files
 
 ### M3.3 - Usage tests on a second fish species
 
