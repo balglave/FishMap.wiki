@@ -54,16 +54,23 @@ Delivery: _8 March_
 => Transform main.R => flat of examples => complete vignette
 => Tansform each chunk as a big function, with saved outputs (rds), and add a unit test
 
+#### M3.1.1
+
 - les sources dans "inst/" pour faire du `source(system.file(package = "FishMap"))`
     + Transformer "main.R" en conséquence, pour qu'il soit toujours fonctionnel
 - Follow "main.R" to create a flat file => 3-4 parties following existing divisions
-   + Each part is a function
-   + Functions will be stored, documented and tested in thematic flat files
+
+#### M3.1.2
+
+- Each part of the 'main.Rmd' is a function
+- Each function is tested with at least `expect_error(NA)`
+- Functions will be stored, documented and tested in thematic flat files
+
 
 ### M3.2- About a flat by source
 
 Nb days: 3
-Delivery: _6 March_
+Delivery: ~6 March~ 15 March
 
 - Unit test
 - Usage tests
