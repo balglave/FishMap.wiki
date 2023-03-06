@@ -18,7 +18,8 @@
 
 ## M2 - Make sure current scripts work
 
-Nb days: 1 day
+Nb days: 1 day  
+
 :heavy_check_mark: Delivery: ~28 Feb~ ~1st March~ ~2nd March~ ~6 March~
 
 - Execute all scripts
