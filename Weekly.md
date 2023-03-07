@@ -38,14 +38,17 @@ Note that we did not close some "Validation" and "Blocked" issues as they are tr
 
 :stop_sign: Blocked
 
+- As dev, I'd like to know if the outputs of the model are the same between our machine and the client's machine: [issue 15](https://github.com/balglave/FishMap/issues/15) - @balglave
 - [bug] As user, I'd like to be able to use the last version of spatial packages: [issue 12](https://github.com/balglave/FishMap/issues/12) - Not assigned
+- [ci] As dev, I'd like {FishMap} to run on Windows and MacOS installations: [issue 24](https://github.com/balglave/FishMap/issues/24) - @statnmap
+- As dev, we would like Cervan to be added as contributor of the project: [issue 25](https://github.com/balglave/FishMap/issues/25) - Not assigned
 
 
 :thumbsup: Realised and to validate
 
 - [feat] As dev, I'd like to easily and safely export outputs of the original scripts out of the project dir: [issue 9](https://github.com/balglave/FishMap/issues/9) - @balglave
-- [feat] As user, I'd like the 'main.R' file to be presented as a vignette of the package: [issue 18](https://github.com/balglave/FishMap/issues/18) - @dagousket
 - [feat] As user, I'd like to have a scheme of the use of the package: [issue 20](https://github.com/balglave/FishMap/issues/20) - @balglave
+- [feat] As user, I'd like the 'main.R' file to be presented as a vignette of the package: [issue 18](https://github.com/balglave/FishMap/issues/18) - @dagousket
 
 
 :spiral_notepad: In progress
@@ -53,15 +56,10 @@ Note that we did not close some "Validation" and "Blocked" issues as they are tr
 - [feat] As client, I'd like part 1 of the flat_main to be a documented and tested function: [issue 19](https://github.com/balglave/FishMap/issues/19) - @dagousket
 
 
-:thumbsup: Ready
-
-- As dev, I'd like to know if the outputs of the model are the same between our machine and the client's machine: [issue 15](https://github.com/balglave/FishMap/issues/15) - @balglave
-
-
 :seedling: New issues opened
 
 - As dev, we would like Cervan to be added as contributor of the project: [issue 25](https://github.com/balglave/FishMap/issues/25) - Not assigned
-- [ci] Ad dev, I'd like FishMap to run on Windows and MacOS installations: [issue 24](https://github.com/balglave/FishMap/issues/24) - @statnmap
+- [ci] As dev, I'd like {FishMap} to run on Windows and MacOS installations: [issue 24](https://github.com/balglave/FishMap/issues/24) - @statnmap
 - [bug] As user, I'd like the spatial data preparation to work properly: [issue 22 (closed)](https://github.com/balglave/FishMap/issues/22) - Not assigned
 - [feat] As user, I'd like to have a scheme of the use of the package: [issue 20](https://github.com/balglave/FishMap/issues/20) - @balglave
 - [feat] As client, I'd like part 1 of the flat_main to be a documented and tested function: [issue 19](https://github.com/balglave/FishMap/issues/19) - @dagousket
@@ -71,9 +69,6 @@ Note that we did not close some "Validation" and "Blocked" issues as they are tr
 - [test] As dev, I'd like my test to run on a toy dataset in a reasonable time frame : [issue 10 (closed)](https://github.com/balglave/FishMap/issues/10) - @balglave
 - [feat] As dev, I'd like to easily and safely export outputs of the original scripts out of the project dir: [issue 9](https://github.com/balglave/FishMap/issues/9) - @balglave
 - [feat] As dev, I'd like to be sure that original scripts work: [issue 7 (closed)](https://github.com/balglave/FishMap/issues/7) - @balglave
-
-
-
 
 # 2023-02-24
 
