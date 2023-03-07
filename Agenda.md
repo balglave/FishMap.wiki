@@ -94,11 +94,13 @@ Delivery: ~6 March~ 15 March
 
 See : https://github.com/balglave/FishMap/tree/client
 
-## M4 - Create Rmd skeleton to include/present the full analysis
+## M4 - Improve maps creation
+
+:timer_clock: Nb days: 5
+_optional_
+
+## M5 - Create Rmd skeleton to include/present the full analysis
 
 _optional_
 
 :timer_clock: Nb days: 1
-## M5 - Improve maps creation
-
-_optional_
