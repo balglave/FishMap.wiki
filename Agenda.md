@@ -18,9 +18,9 @@
 
 ## M2 - Make sure current scripts work
 
-Nb days: 1 day  
+:timer_clock: Nb days: 1 day  
 
-:heavy_check_mark: Delivery: ~28 Feb~ ~1st March~ ~2nd March~ ~6 March~
+:heavy_check_mark: Delivery: ~28 Feb~ ~1st March~ ~2nd March~ 6 March
 
 - Execute all scripts
 - Get outputs of each step => drived by `source()`
@@ -49,13 +49,22 @@ Nb days: 1 day
 
 ### M3.1- Create a main usage flat Rmd
 
-Nb days: 2
+:timer_clock: Nb days: 2
 Delivery: _8 March_
 
 => Transform main.R => flat of examples => complete vignette
 => Tansform each chunk as a big function, with saved outputs (rds), and add a unit test
 
+
+:warning: 
+
+- Problem of obsolete spatial packages that impair spatial data manipulation
+- Declaration of spatial dependencies that are Suggests of dependencies
+- Compilation of TMB by different OSes
+
 #### M3.1.1
+
+:heavy_check_mark: Delivery 7 March
 
 - les sources dans "inst/" pour faire du `source(system.file(package = "FishMap"))`
     + Transformer "main.R" en conséquence, pour qu'il soit toujours fonctionnel
@@ -70,7 +79,7 @@ Delivery: _8 March_
 
 ### M3.2- About a flat by source
 
-Nb days: 3
+:timer_clock: Nb days: 3
 Delivery: ~6 March~ 15 March
 
 - Unit test
@@ -81,12 +90,15 @@ Delivery: ~6 March~ 15 March
 
 ### M3.3 - Usage tests on a second fish species
 
-Nb days: 1
+:timer_clock: Nb days: 1
+
+See : https://github.com/balglave/FishMap/tree/client
 
 ## M4 - Create Rmd skeleton to include/present the full analysis
 
 _optional_
 
+:timer_clock: Nb days: 1
 ## M5 - Improve maps creation
 
 _optional_
