@@ -79,7 +79,7 @@ Delivery: _8 March_
 
 ### M3.2- About a flat by source
 
-:timer_clock: Nb days: 3
+:timer_clock: Nb days: 4
 Delivery: ~6 March~ 15 March
 
 - Unit test
