@@ -9,8 +9,8 @@ Would you be available ?
 
 This week, we faced multiple problems with installation and use of the package.  
 - You saw the problems of time of calculations. Thank you for your quick answers and propositions. This makes it quicker for us
-- We opened new issue blocked concerning spatial packages (). The fix proposed by Juliette helps, but for the sake of your package, you may want to think about upgrading spatial packages.
-- We opened a new issue blocked concerning installation on Windows/MacOS in the CI ()
+- We opened new issue blocked concerning spatial packages ([#12](https://github.com/balglave/FishMap/issues/12)). The fix proposed by Juliette helps, but for the sake of your package, you may want to think about upgrading spatial packages.
+- We opened a new issue blocked concerning installation on Windows/MacOS in the CI ([#24](https://github.com/balglave/FishMap/issues/24))
 
 Please have a look at these issues.  
 This problems highly impaired the time security margin we had. If you look at the [agenda](https://github.com/balglave/FishMap/wiki/Agenda), you will see that finishing the general transformation as proper R functions will require **6 days** if we do not face newer problems, over the **9 days** remaining (which should include meetings as well).  
