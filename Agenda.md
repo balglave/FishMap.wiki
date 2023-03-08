@@ -10,13 +10,13 @@
 
 # Steps
 
-## :heavy_check_mark: M1 - Create package structure
+## ✅ M1 - Create package structure
 
 :heavy_check_mark: Delivery: _28 Feb._
 
 - pkgdown, codecov, CI, structure du package
 
-## :heavy_check_mark: M2 - Make sure current scripts work
+## ✅ M2 - Make sure current scripts work
 
 :timer_clock: Nb days: 1 day  
 
