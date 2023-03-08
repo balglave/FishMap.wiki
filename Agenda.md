@@ -76,6 +76,18 @@ Delivery: _8 March_
 - Each function is tested with at least `expect_error(NA)`
 - Functions will be stored, documented and tested in thematic flat files
 
+##### M3.1.2.1
+Delivery: 8 March
+- Part one of flat_main is a function stored, documented and tested
+
+##### M3.1.2.2
+Delivery: 8 March
+- Part two "fit model" of flat_main is a function stored, documented and tested
+
+##### M3.1.2.3
+Delivery: 9 March
+- Part three "generate output graphs" of flat_main is a function stored, documented and tested
+
 
 ### M3.2- About a flat by source
 
