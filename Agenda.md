@@ -111,7 +111,7 @@ Delivery: ~6 March~ 15 March
 
 
 
-### M3.3 - Usage tests on a second fish species
+## M4 - Usage tests on a second fish species
 
 :timer_clock: Nb days: 1
 
@@ -119,12 +119,23 @@ See : https://github.com/balglave/FishMap/tree/client
 
 - Run the main vignette with another species to be sure we did not miss anything
 
-## M4 - Improve maps creation
+## M5 - Make it run on Windows and MacOS
+
+:timer_clock: Nb days: 1
+_optional_
+
+- CI fails. Set back the CI with windows and MacOS
+- See: https://github.com/balglave/FishMap/issues/24
+
+## M5 - Improve maps creation, and use more recent packages
 
 :timer_clock: Nb days: 5
 _optional_
 
-## M5 - Create Rmd skeleton to include/present the full analysis
+- Move from {raster} to {terra}, and from {sp} to {sf}
+- See: https://github.com/balglave/FishMap/issues/12
+
+## M6 - Create Rmd skeleton to include/present the full analysis
 
 _optional_
 
