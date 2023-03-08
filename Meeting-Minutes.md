@@ -1,3 +1,24 @@
+# 2023-03-08 - Meeting
+
+- Description of what happened till now, and problems encountered
+- Validation of priorities
+	+ Do not focus on spatial packages problems
+	+ Do not focus on CI problems with MacOS and Windows
+	+ Do not include the second species if not necessary for unit tests
+- It is better to properly finish the first step with proper functions, doc and tests, even if we stop before; than having half realised, not tested all functions.
+
+## Next steps
+
+- Finish transformation of parts as big functions in the dev/flat_main.Rmd
+- Compare outputs of Baptiste, Juliette and Swann to see whats similar and whats different
+	+ Define with Ifremer what is acceptable difference and what is not, to include in unit tests
+- Put second species on the side, for future tests with the vignette
+	+ Add a section in the "Agenda"
+- Go back to function 1 and transform it as a proper function, without calls to source, and with datapat as parameters
+	+ Data in "inst/" should only be called for examples and tests
+	+ There are not even default values. The function should fail if data is missing.
+
+
 # 2023-03-02 - Complementary information
 
 Information from Baptiste (Issue #10):  
