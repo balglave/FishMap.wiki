@@ -70,26 +70,27 @@ Delivery: _8 March_
     + Transformer "main.R" en conséquence, pour qu'il soit toujours fonctionnel
 - Follow "main.R" to create a flat file => 3-4 parties following existing divisions
 
-#### M3.1.2
+#### ✅ M3.1.2
 
 - Each part of the 'main.Rmd' is a function
 - Each function is tested with at least `expect_error(NA)`
 - Functions will be stored, documented and tested in thematic flat files
 
 ##### M3.1.2.1
-Delivery: 8 March
+✅ Delivery: 8 March
 - Part one of flat_main is a function stored, documented and tested
 
 ##### M3.1.2.2
-Delivery: 8 March
+✅ Delivery: 8 March
 - Part two "fit model" of flat_main is a function stored, documented and tested
 
 ##### M3.1.2.3
-Delivery: 9 March
+✅ Delivery: 9 March
 - Part three "generate output graphs" of flat_main is a function stored, documented and tested
 
-### M3.2 - Compare outputs to create proper unit tests
-:timer_clock: Nb days: 2
+### 🟣 M3.2 - Compare outputs to create proper unit tests
+
+⏳ Nb days: 2
 Delivery: 14 March
 
 - Compare outputs of Baptiste, Juliette and Swann to see whats similar and whats different
@@ -98,7 +99,7 @@ Delivery: 14 March
 
 ### M3.3- About a flat by source
 
-:timer_clock: Nb days: 3
+⏳  Nb days: 3
 Delivery: ~6 March~ 15 March
 
 - Go back to block functions and transform them as proper functions, without calls to `source()`, and with data path as parameters
@@ -109,11 +110,29 @@ Delivery: ~6 March~ 15 March
 - Usage tests
 - Store function outputs in external folder
 
+##### M3.3.1
+⏳  Nb days: 1
+Delivery: 
+- Part "data prep" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
+- "dev/flat_main.Rmd" now only calls the `fm_load_data()` function directly, and is used for general doc, and full usage unit test.
 
+##### M3.3.2
+⏳  Nb days: 1
+Delivery: 
+
+- Part "fit model" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
+- "dev/flat_main.Rmd" now only calls the `fm_fit_model()` function directly, and is used for general doc, and full usage unit test.
+
+##### M3.3.3
+⏳  Nb days: 1
+Delivery: 
+
+- Part "generate output graphs" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
+- "dev/flat_main.Rmd" now only calls the `fm_generate_graphs()` function directly, and is used for general doc, and full usage unit test.
 
 ## M4 - Usage tests on a second fish species
 
-:timer_clock: Nb days: 1
+⏳  Nb days: 1
 
 See : https://github.com/balglave/FishMap/tree/client
 
@@ -121,7 +140,7 @@ See : https://github.com/balglave/FishMap/tree/client
 
 ## M5 - Make it run on Windows and MacOS
 
-:timer_clock: Nb days: 1
+⏳  Nb days: 1
 _optional_
 
 - CI fails. Set back the CI with windows and MacOS
