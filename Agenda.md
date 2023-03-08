@@ -88,11 +88,21 @@ Delivery: 8 March
 Delivery: 9 March
 - Part three "generate output graphs" of flat_main is a function stored, documented and tested
 
+### M3.2 - Compare outputs to create proper unit tests
+:timer_clock: Nb days: 2
+Delivery: 14 March
 
-### M3.2- About a flat by source
+- Compare outputs of Baptiste, Juliette and Swann to see whats similar and whats different
+	+ Define with Ifremer what is acceptable difference and what is not, to include in unit tests
 
-:timer_clock: Nb days: 4
+### M3.3- About a flat by source
+
+:timer_clock: Nb days: 3
 Delivery: ~6 March~ 15 March
+
+- Go back to block functions and transform them as proper functions, without calls to `source()`, and with data path as parameters
+	+ Data in "inst/" should only be called for examples and tests
+	+ There are not even default values. The function should fail if data is missing.
 
 - Unit test
 - Usage tests
@@ -105,6 +115,8 @@ Delivery: ~6 March~ 15 March
 :timer_clock: Nb days: 1
 
 See : https://github.com/balglave/FishMap/tree/client
+
+- Run the main vignette with another species to be sure we did not miss anything
 
 ## M4 - Improve maps creation
 
