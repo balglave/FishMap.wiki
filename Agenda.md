@@ -94,6 +94,7 @@ Delivery: 14 March
 
 - Compare outputs of Baptiste, Juliette and Swann to see whats similar and whats different
 	+ Define with Ifremer what is acceptable difference and what is not, to include in unit tests
+- Probably use {waldo}
 
 ### M3.3- About a flat by source
 
