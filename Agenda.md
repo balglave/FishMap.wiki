@@ -35,7 +35,7 @@
 - Model fit is quite long and reduce dev efficiency
 - Change R script: Reduce time period and spatial precision to allow small unit tests and examples. (Issue #10)
 
-## M3⚠️ - Convert scripts to flats
+## ⚠️M3 - Convert scripts to flats
 
 - {fusen} 
 - doc to explain the different steps
@@ -47,7 +47,7 @@
 
 => Driven by `source()`. About a flat by "source".
 
-### M3.1⚠️ - Create a main usage flat Rmd
+### ✅⚠️M3.1 - Create a main usage flat Rmd
 
 :timer_clock: Nb days: 2
 Delivery: _8 March_
