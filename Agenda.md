@@ -124,6 +124,7 @@ Delivery: ~6 March~ 15 March
 - Unit test
 - Usage tests
 - Store function outputs in external folder
+- Edit schematic of the package
 
 ##### M3.3.1
 ⏳  Nb days: 1
