@@ -162,7 +162,18 @@ _optional_
 - CI fails. Set back the CI with windows and MacOS
 - See: https://github.com/balglave/FishMap/issues/24
 
-## M5 - Improve maps creation, and use more recent packages
+## M6 - Make a YAML file for the input parameters 
+
+⏳  Nb days: 0.5j
+
+- First identify the parameters to pull up
+- Structure by category (data, spatial, model) => Ask how to order them
+
+## M7 - Set up a CRON to launch the GitHub Action every month
+
+⏳  Nb days: 0.5j
+
+## M8 - Improve maps creation, and use more recent packages
 
 :timer_clock: Nb days: 5
 _optional_
