@@ -1,3 +1,129 @@
+# 2022-03-14 - ThinkR internals
+
+> Part 1 - variables
+- Bringing up the "k" as a parameter of function 1 => Swann + Cervan
+    - And the others listed by Juliette
+- Update the "developer" schema on the Readme: Swann
+- Name the thumbnails "dev-" in title: Swann
+- usethis::edit_r_environ(): Swann
+
+- Unit tests of function 1 (0.5j): Swann
+    - Can be stored in "inst/". Can be used for examples.
+    - `if (file.exists())` => relative paths
+    - A code, documented for devs that tells how and what to copy from the output folder (var. env.), to "inst/" or "testthat/" as appropriate
+    - withr::with_seed(1234, {}) in tests => `fit_models()`
+- Remove the sources of function 1 (2j): Swann
+
+
+> Part 2 - fit
+- What level of accuracy for unit tests for the 'fit model()' function? (1j): Seb
+    - k = 0.75 => ticket
+    - ticket * 3 for Baptiste's differences
+- Prepare unit tests for fit_model: Cervan
+    - Variable envt (k) for more precise tests: Cervan
+- Remove the source of the "fit_model" function (1j): Cervan
+
+
+- Make a YAML file for the input parameters (0.5j) OK
+    - First identify the parameters to pull up
+    - Structure by category (data, spatial, model) => Ask how to order them
+- Installation on Windows (1 day ?)
+- Set up a CRON to launch the GitHub Action every month
+- Do we make a general function that launches everything at once (0.5d)
+    - Rather not for: We have only 3 functions, that's fine
+
+
+# 2022-03-13 - Intermediate Delivery
+
+## Presence
+
+- Sébastien, ThinkR
+- Mathieu, Ifremer
+- Juliette, Ifremer
+- Baptiste, UW
+
+## Where we are
+
+Good news, the package is installable and usable as is!
+
+- I propose to make you the demo: https://balglave.github.io/FishMap/
+
+- Launch the "Running FishMap" thumbnail: https://balglave.github.io/FishMap/articles/running-fishmap.html
+
+## Board tour
+
+- Tickets in validation
+    - Ticket #19: 
+        - Can we validate it together?
+        - Ticket blocked to be processed for parameters: URL
+- Ticket #15 to be processed
+    - Ticket is not ready
+    - https://balglave.github.io/FishMap/articles/check_model_reproducibility.html#loading-clients-output
+    - Which versions of TMB, INLA? 
+    - Which version of R?
+        - Baptiste: Microsoft R Open
+    - Which OS?
+    - How do we manage outputs?
+        - Test on all values?
+        - Which values are relevant to test?
+        - What will happen if the TMB version changes?
+        - Tolerance?
+
+=> Should we run the comparison on a higher spatial resolution to compare the values before making a decision on the accuracy of the unit tests?
+    + What parameter to put back? `k = 0.75` ?
+```r
+ # Mesh parameterization
+  # reduce the mesh size (k = 0.25 now) reduces the number of knots at which the spatial random effect is computed.
+  k <- 0.75
+```
++ For Baptiste:
+=> Spatial more accurate
+=> Update TMB + INLA => Run again
+=> Change version of R => Run again
++ For ThinkR
+=> We can put an environment variable to perform unit tests on more precise data when we pour in 'main' or on manual request (dev_history)
+=> usethis::edit_r_environ()
+
+## Agenda
+
+- We did 10.5 days of development
+    - 20 days sold + 5 junior days
+    - 2 days consumed more than what was planned in the schedule
+    - We have 14.5 days left to do
+- Let's move the delivery date
+- Make the invitation for March 27 - Intermediate delivery
+    - 4pm - 5pm
+    - => consumed : 21.5 days
+    - => [x] Meeting to be held
+- Recipe time => 2 weeks
+- Resume on April 11 afternoon => Meeting to be held
+    - Feedback / prioritization
+    - 15h30 - 17h00
+    - => [x] Meeting to be held
+- Final delivery later
+    - 3.5 days after acceptance
+- => Final on April 13, afternoon
+    - => [x] Meeting to be held
+    - 15h30 - 17h00
+
+## What's next
+
+=> LeadDev needed: 1h/0.5d (~0.5d / 2d dev)
+- Update the "developer" schema on the Readme
+- Name the thumbnails "dev-" in title
+- Unit tests of function 1 (0.5d)
+- Remove sources from function 1 (2 days)
+- What level of accuracy for the unit tests for the 'fit model()' function? (1j)
+- Remove the source of the 'fit_model' function (1d)
+- Make a YAML file for the input parameters (0.5d) OK
+- Installation on Windows (1d ?)
+- Set up a CRON to launch the GitHub Action every month
+- Do we make a general function that launches everything at once (0.5d)
+
+## Satisfaction
+
+:+1: 
+
 # 2023-03-08 - Meeting
 
 - Description of what happened till now, and problems encountered
