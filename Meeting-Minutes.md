@@ -4,22 +4,23 @@
 - Bringing up the "k" as a parameter of function 1 => Swann + Cervan: https://github.com/balglave/FishMap/issues/34
     - And the others listed by Juliette
 - Update the "developer" schema on the Readme: Swann : https://github.com/balglave/FishMap/issues/35
-- Name the thumbnails "dev-" in title: Swann
+- Name the thumbnails "dev-" in title: Swann : https://github.com/balglave/FishMap/issues/44
 - usethis::edit_r_environ(): Swann : https://github.com/balglave/FishMap/issues/35
 
-- Unit tests of function 1 (0.5j): Swann
+- Unit tests of function 1 (0.5j): Swann : https://github.com/balglave/FishMap/issues/45
     - Can be stored in "inst/". Can be used for examples.
     - `if (file.exists())` => relative paths
     - A code, documented for devs that tells how and what to copy from the output folder (var. env.), to "inst/" or "testthat/" as appropriate
     - withr::with_seed(1234, {}) in tests => `fit_models()`
+
 - Remove the sources of function 1 (2j): Swann
 
 
 > Part 2 - fit
-- What level of accuracy for unit tests for the 'fit model()' function? (1j): Seb
+- [x] What level of accuracy for unit tests for the 'fit model()' function? (1j): Seb : https://github.com/balglave/FishMap/issues/38
     - k = 0.75 => ticket
     - ticket * 3 for Baptiste's differences
-- Prepare unit tests for fit_model: Cervan
+- Prepare unit tests for fit_model: Cervan : https://github.com/balglave/FishMap/issues/36
     - Variable envt (k) for more precise tests: Cervan
 - Remove the source of the "fit_model" function (1j): Cervan
 
