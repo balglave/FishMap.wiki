@@ -3,7 +3,7 @@
 > Part 1 - variables
 - Bringing up the "k" as a parameter of function 1 => Swann + Cervan: https://github.com/balglave/FishMap/issues/34
     - And the others listed by Juliette
-- Update the "developer" schema on the Readme: Swann
+- Update the "developer" schema on the Readme: Swann : https://github.com/balglave/FishMap/issues/35
 - Name the thumbnails "dev-" in title: Swann
 - usethis::edit_r_environ(): Swann : https://github.com/balglave/FishMap/issues/35
 
