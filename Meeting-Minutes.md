@@ -1,7 +1,7 @@
 # 2022-03-14 - ThinkR internals
 
 > Part 1 - variables
-- Bringing up the "k" as a parameter of function 1 => Swann + Cervan
+- Bringing up the "k" as a parameter of function 1 => Swann + Cervan: https://github.com/balglave/FishMap/issues/34
     - And the others listed by Juliette
 - Update the "developer" schema on the Readme: Swann
 - Name the thumbnails "dev-" in title: Swann
