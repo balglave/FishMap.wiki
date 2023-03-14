@@ -104,6 +104,14 @@ Need to test:
 - [ ] Update of packages
 - [ ] Update of R
 
+Need to update main function tests accordingly:
+
+Outputs are reproducible, main functions unit tests can be more precise
+
+- [ ] fm_load_data()
+- [ ] fm_fit_model()
+- [ ] fm_generate_graphs()
+
 ### 🟣 M3.3- About a flat by source
 
 ⏳  Nb days: 3
