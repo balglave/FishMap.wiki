@@ -53,11 +53,11 @@ Good news, the package is installable and usable as is!
 ## Board tour
 
 - Tickets in validation
-    - Ticket #19: 
+    - Ticket [#19](https://github.com/balglave/FishMap/issues/19): 
         - Can we validate it together?
         - Ticket blocked to be processed for parameters: URL
-- Ticket #15 to be processed
-    - Ticket is not ready
+- Ticket [#15](https://github.com/balglave/FishMap/issues/15) to be processed
+    - :heavy_check_mark: Ticket is not ready
     - https://balglave.github.io/FishMap/articles/check_model_reproducibility.html#loading-clients-output
     - Which versions of TMB, INLA? 
     - Which version of R?
@@ -94,16 +94,16 @@ Good news, the package is installable and usable as is!
 - Make the invitation for March 27 - Intermediate delivery
     - 4pm - 5pm
     - => consumed : 21.5 days
-    - => [x] Meeting to be held
+    - => :heavy_check_mark:  Meeting to be held
 - Recipe time => 2 weeks
 - Resume on April 11 afternoon => Meeting to be held
     - Feedback / prioritization
     - 15h30 - 17h00
-    - => [x] Meeting to be held
+    - => :heavy_check_mark:  Meeting to be held
 - Final delivery later
     - 3.5 days after acceptance
 - => Final on April 13, afternoon
-    - => [x] Meeting to be held
+    - => :heavy_check_mark:  Meeting to be held
     - 15h30 - 17h00
 
 ## What's next
