@@ -97,7 +97,14 @@ Delivery: 14 March
 	+ Define with Ifremer what is acceptable difference and what is not, to include in unit tests
 - Probably use {waldo}
 
-### M3.3- About a flat by source
+Need to test:
+
+- [x] Lowres dataset: https://balglave.github.io/FishMap/articles/check_model_reproducibility.html
+- [ ] highres data: https://github.com/balglave/FishMap/issues/38
+- [ ] Update of packages
+- [ ] Update of R
+
+### 🟣 M3.3- About a flat by source
 
 ⏳  Nb days: 3
 Delivery: ~6 March~ 15 March
