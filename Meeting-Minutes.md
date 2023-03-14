@@ -5,7 +5,7 @@
     - And the others listed by Juliette
 - Update the "developer" schema on the Readme: Swann
 - Name the thumbnails "dev-" in title: Swann
-- usethis::edit_r_environ(): Swann
+- usethis::edit_r_environ(): Swann : https://github.com/balglave/FishMap/issues/35
 
 - Unit tests of function 1 (0.5j): Swann
     - Can be stored in "inst/". Can be used for examples.
