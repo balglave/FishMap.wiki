@@ -1,3 +1,45 @@
+# 2023-03-16 - ThinkR Point
+
+## Precision
+
+- expect_equivalent() instead expect_equal() 
+- Set precision 1E-4 / 1E-5 in expect_equal / expect_equivalent
+
+## Tour of the board
+
+- Ticket #47 -> Ready
+
+## Question
+
+- Increase the code coverage by taking into account the `if()`.
+- The flat_main does not contain a `function` chunk, only `{r}` for the usage thumbnail and a `test-global, filename="global.R"` chunk which is output in a dedicated file.
+- 7-8 min time to do the complete check, with the thumbnails
+	+ Store files in "inst/" for re-use in examples, rather than in "tests/testthat/".
+	+ Check no-thumbnails between each commit. check full before push
+	
+## TODO
+
+- Finish PR + Validation
+- 
+
+- flat_update_expected_test_outputs => thumbnail of "dev
+	+ Why & How to update test outputs
+		+ If TMB/INLA give different outputs: think to update the minimal version in DESCRIPTION, then update the expects
+		+ If the functions have changed, update the expects
+	+ Code: run all and save all expects rds as `eval=FALSE`.
+```r
+Sys.setenv("FISHMAP_TEST_RESOLUTION" = "small") # "full
+Sys.setenv(FISHMAP_UPDATE_TEST_OUTPUTS = "TRUE")
+Sys.setenv(FISHMAP_OUTPUT_DIR = here::here("tests/testthat/"))
+testthat::test_file("tests/testthat/test-fm_load_data.R")
+
+=> We know the tests will crash the first time
+=> The second time should be good
+testthat::test_file("tests/testthat/test-fm_load_data.R")
+```
+	+ => This flat comes out in thumbnail only.
+=> Resume in cherry-pick the commit sent on `45-follow-up
+
 # 2022-03-14 - ThinkR internals
 
 > Part 1 - variables
