@@ -111,7 +111,7 @@ Need to update main function tests accordingly:
 Outputs are reproducible, main functions unit tests can be more precise
 
 - [ ] fm_load_data(): Low resolution output only
-- [ ] fm_fit_model(): Low resolution output only
+- [x] fm_fit_model(): Low resolution output only
 - [ ] fm_generate_graphs(): Low resolution output only
 
 ### 🟣 M3.3- About a flat by source
@@ -151,6 +151,8 @@ Delivery:
 ### M3.4 - Deal with high resolution unit tests
 
 ⏳  Nb days: 2
+
+Please for `fm_fit_model`, find informations about what to test in comment of this closed issue : https://github.com/balglave/FishMap/issues/47
 
 ## M4 - Usage tests on a second fish species
 
