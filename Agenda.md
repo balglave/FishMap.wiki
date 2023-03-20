@@ -100,11 +100,13 @@ Delivery: 14 March
 Need to test:
 
 - [x] Lowres dataset: https://balglave.github.io/FishMap/articles/check_model_reproducibility.html
-- [ ] highres data: https://github.com/balglave/FishMap/issues/38
-- [ ] Update of packages
-- [ ] Update of R
+- [x] highres data: https://github.com/balglave/FishMap/issues/38
+- [ ] Update of packages: https://github.com/balglave/FishMap/issues/53
+    - Includes Update of R
 
 Need to update main function tests accordingly:
+
+- [ ] Explain how to update tests outputs
 
 Outputs are reproducible, main functions unit tests can be more precise
 
