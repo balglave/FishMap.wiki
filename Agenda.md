@@ -110,9 +110,9 @@ Need to update main function tests accordingly:
 
 Outputs are reproducible, main functions unit tests can be more precise
 
-- [ ] fm_load_data()
-- [ ] fm_fit_model()
-- [ ] fm_generate_graphs()
+- [ ] fm_load_data(): Low resolution output only
+- [ ] fm_fit_model(): Low resolution output only
+- [ ] fm_generate_graphs(): Low resolution output only
 
 ### 🟣 M3.3- About a flat by source
 
@@ -147,6 +147,8 @@ Delivery:
 
 - Part "generate output graphs" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
 - "dev/flat_main.Rmd" now only calls the `fm_generate_graphs()` function directly, and is used for general doc, and full usage unit test.
+
+### 🟣 M3.4 - Deal with high resolution unit tests
 
 ## M4 - Usage tests on a second fish species
 
