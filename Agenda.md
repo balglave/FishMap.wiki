@@ -76,15 +76,15 @@ Delivery: _8 March_
 - Each function is tested with at least `expect_error(NA)`
 - Functions will be stored, documented and tested in thematic flat files
 
-##### M3.1.2.1
+##### ✅ M3.1.2.1
 ✅ Delivery: 8 March
 - Part one of flat_main is a function stored, documented and tested
 
-##### M3.1.2.2
+##### ✅ M3.1.2.2
 ✅ Delivery: 8 March
 - Part two "fit model" of flat_main is a function stored, documented and tested
 
-##### M3.1.2.3
+##### ✅ M3.1.2.3
 ✅ Delivery: 9 March
 - Part three "generate output graphs" of flat_main is a function stored, documented and tested
 
@@ -99,8 +99,8 @@ Delivery: 14 March
 
 Need to test:
 
-- [x] Lowres dataset: https://balglave.github.io/FishMap/articles/check_model_reproducibility.html
-- [x] highres data: https://github.com/balglave/FishMap/issues/38
+- ✅ Lowres dataset: https://balglave.github.io/FishMap/articles/check_model_reproducibility.html 
+- ✅ highres data: https://github.com/balglave/FishMap/issues/38 
 - [ ] Update of packages: https://github.com/balglave/FishMap/issues/53
     - Includes Update of R
 
@@ -111,7 +111,7 @@ Need to update main function tests accordingly:
 Outputs are reproducible, main functions unit tests can be more precise
 
 - [ ] fm_load_data(): Low resolution output only
-- [x] fm_fit_model(): Low resolution output only
+- ✅ fm_fit_model(): Low resolution output only
 - [ ] fm_generate_graphs(): Low resolution output only
 
 ### 🟣 M3.3- About a flat by source
@@ -134,7 +134,7 @@ Delivery:
 - Part "data prep" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
 - "dev/flat_main.Rmd" now only calls the `fm_load_data()` function directly, and is used for general doc, and full usage unit test.
 
-##### M3.3.2
+##### ✅ M3.3.2
 ⏳  Nb days: 1
 Delivery: 
 
