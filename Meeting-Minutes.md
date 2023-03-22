@@ -1,3 +1,43 @@
+# 2023-03-22 - ThinkR point
+
+## Bilan précédent
+
+* [x] Update the "developer" schema on the Readme
+* [x] Name the thumbnails "dev-" in title
+* [x] Unit tests of function 1 (0.5d)
+* [ ] Remove sources from function 1 (2 days)
+* [i] What level of accuracy for the unit tests for the 'fit model()' function? (1j) => tolerance: 1e-6
+* [x] Remove the source of the 'fit_model' function (1d)
+* [ ] Make a YAML file for the input parameters (0.5d) OK
+* [ ] Installation on Windows (1d ?)
+* [ ] Set up a CRON to launch the GitHub Action every month
+* [-] Do we make a general function that launches everything at once (0.5d)
+
+## Ce qu'on a fait en plus
+
+* [x] Comparaison avec les nouvelles versions de packages => Avec recommandations ... **+1j**
+    + Pas de différence à `1e-4`, mais des différences à `1e-5`
+* [x] Tests unitaires avec sauvegarde intermédiaire, pour pouvoir mettre à jour les expected de manière abordable, et utiliser les sorties pour les exemples et réduire le temps de check => Fonction 1, 2, 3 générales => **+1.5j**
+    + [ ] Passer les exemples en `\donttest{}` => Faire tourner le check en local, avec la balise "donttest".
+* [x] Refaire les paramètres des fonctions, changement des paramètres par défaut qui a impliqué de retravailler chaque exemple et test (notamment des valeurs par défaut qui passe à `NULL`, nécessitent d'être remplie pour les exemples. **+1j**
+* [ ] Réaliser le test unitaire sur le workflow complet, avec les fonctions qui s'enchainent pour de vrai (pas de stockage des variables intermédiaires) **+0.5j**
+
+## L'avenir
+
+Il reste actuellement encore 5 jours de développement. Voici notre proposition pour ces 5 jours :
+* 2 jours consacrés à la mise en fonction des sources de script dans les fonctions => `fm_load_data()`
+* 0.5 jour pour la mise en flat file des fonctions de graphiques
+* 0.5 jour pour la documentation sur la mise à jour des fichiers de test
+* 0.5 jour pour la restitution
+* 1.5 jour pour implémenter vos retours d'utilisation 
+Qu'est ce qui ne sera pas aborder ?
+* Les tests avec les modèles 'high resolution' (2j)
+* Tester le code sur une autre espèce (mais c'est peut être l'occasion pour vous de le faire) (1j)
+* Réparer le CI pour windows (1j)
+* Faire un YAML de configuration (0.5j)
+* Mettre un CRON sur Github (0.5j)
+* Utiliser {terra} (5j)
+
 # 2023-03-16 - ThinkR Point
 
 ## Precision
