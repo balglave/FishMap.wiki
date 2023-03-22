@@ -15,6 +15,8 @@
 
 ## Ce qu'on a fait en plus
 
+=> Dans l'estimation de la semaine dernière, nous n'avions pas pris en compte le temps de ré-intégration des tickets "Bloqués"
+
 * [x] Comparaison avec les nouvelles versions de packages => Avec recommandations ... **+1j**
     + Pas de différence à `1e-4`, mais des différences à `1e-5`
 * [x] Tests unitaires avec sauvegarde intermédiaire, pour pouvoir mettre à jour les expected de manière abordable, et utiliser les sorties pour les exemples et réduire le temps de check => Fonction 1, 2, 3 générales => **+1.5j**
