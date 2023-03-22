@@ -1,3 +1,47 @@
+# 2023-03-22
+
+:white_check_mark: Realised and validated
+
+- As dev, I would like to have a function without calling source in the fm_fit_model function: [issue 48 (closed)](https://github.com/balglave/FishMap/issues/48) - @Cervangirard
+- As client, I'd like function `fm_load_data()` to be properly tested: [issue 45 (closed)](https://github.com/balglave/FishMap/issues/45) - @balglave
+- As dev, I'd like to know the effects of spatial resolution on outputs comparison: [issue 38 (closed)](https://github.com/balglave/FishMap/issues/38) - @balglave
+- [ci] Temporary hide windows and macos CI checks: [issue 41 (closed)](https://github.com/balglave/FishMap/issues/41) - @balglave
+- As user, I'd like to see the difference between vignettes for developers usage, and vignettes for users: [issue 44 (closed)](https://github.com/balglave/FishMap/issues/44) - @balglave
+- As client, i'd like to have a stable behaviour for outputs of the `fm_fit_model` function: [issue 47 (closed)](https://github.com/balglave/FishMap/issues/47) - @Cervangirard
+- [load_data] Update unit tests of `fm_fit_model()` to store properly the intermediate outputs: [issue 56 (closed)](https://github.com/balglave/FishMap/issues/56) - @balglave
+- [load_data] Update unit tests of `fm_load_data()` to store properly the intermediate outputs: [issue 55 (closed)](https://github.com/balglave/FishMap/issues/55) - @balglave
+- As user, I'd like to have all parameters possible as entry of the function `fm_fit_model()` correctly documented: [issue 63 (closed)](https://github.com/balglave/FishMap/issues/63) - @balglave
+- As dev, i'd like a complete test for the package: [issue 59 (closed)](https://github.com/balglave/FishMap/issues/59) - @Cervangirard
+- As user, I'd like to have all asked parameters as entry of the `fm_load_data()` correctly documented: [issue 43 (closed)](https://github.com/balglave/FishMap/issues/43) - Not assigned
+
+
+:thumbsup: Realised and to validate
+
+-  As dev, I'd like to know the effects of same packages versions on outputs comparison: [issue 53](https://github.com/balglave/FishMap/issues/53) - @balglave
+
+
+:spiral_notepad: In progress
+
+- [fm_load_data] As dev, I would like to have a function for executing the code from `domain_mesh_spde.R`: [issue 66](https://github.com/balglave/FishMap/issues/66) - @dagousket
+
+
+:seedling: New issues opened
+
+- [fm_load_data] As dev, I would like to have a function for executing the code from `domain_mesh_spde.R`: [issue 66](https://github.com/balglave/FishMap/issues/66) - @dagousket
+- As user, I'd like to have all parameters possible as entry of the function `fm_fit_model()` correctly documented: [issue 63 (closed)](https://github.com/balglave/FishMap/issues/63) - @balglave
+- As dev, i'd like a complete test for the package: [issue 59 (closed)](https://github.com/balglave/FishMap/issues/59) - @Cervangirard
+- [load_data] Update unit tests of `fm_fit_model()` to store properly the intermediate outputs: [issue 56 (closed)](https://github.com/balglave/FishMap/issues/56) - @balglave
+- [load_data] Update unit tests of `fm_load_data()` to store properly the intermediate outputs: [issue 55 (closed)](https://github.com/balglave/FishMap/issues/55) - @balglave
+-  As dev, I'd like to know the effects of same packages versions on outputs comparison: [issue 53](https://github.com/balglave/FishMap/issues/53) - @balglave
+- As dev, I'd like to easily update my expected test outputs: [issue 51](https://github.com/balglave/FishMap/issues/51) - Not assigned
+- As dev, I would like to have a function without calling source in the fm_fit_model function: [issue 48 (closed)](https://github.com/balglave/FishMap/issues/48) - @Cervangirard
+- As client, i'd like to have a stable behaviour for outputs of the `fm_fit_model` function: [issue 47 (closed)](https://github.com/balglave/FishMap/issues/47) - @Cervangirard
+- As client, I'd like function `fm_load_data()` to be properly tested: [issue 45 (closed)](https://github.com/balglave/FishMap/issues/45) - @balglave
+- As user, I'd like to see the difference between vignettes for developers usage, and vignettes for users: [issue 44 (closed)](https://github.com/balglave/FishMap/issues/44) - @balglave
+- As user, I'd like to have all asked parameters as entry of the `fm_load_data()` correctly documented: [issue 43 (closed)](https://github.com/balglave/FishMap/issues/43) - Not assigned
+- [ci] Temporary hide windows and macos CI checks: [issue 41 (closed)](https://github.com/balglave/FishMap/issues/41) - @balglave
+- As dev, I'd like to know the effects of spatial resolution on outputs comparison: [issue 38 (closed)](https://github.com/balglave/FishMap/issues/38) - @balglave
+
 # 2023-03-07
 
 ## Summary of the past week
