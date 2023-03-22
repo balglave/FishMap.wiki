@@ -181,6 +181,10 @@ Delivery:
 
 - https://github.com/balglave/FishMap/issues/66#issuecomment-1479311524
 
+##### Test on loop `scientific_observation == "Density"`
+
+- https://github.com/balglave/FishMap/issues/70#issuecomment-1479625265
+
 ### M3.4 - Deal with high resolution unit tests
 
 ⏳  Nb days: 2
