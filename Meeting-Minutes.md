@@ -22,7 +22,7 @@
 * [x] Tests unitaires avec sauvegarde intermédiaire, pour pouvoir mettre à jour les expected de manière abordable, et utiliser les sorties pour les exemples et réduire le temps de check => Fonction 1, 2, 3 générales => **+1.5j**
     + [ ] Passer les exemples en `\donttest{}` => Faire tourner le check en local, avec la balise "donttest".
 * [x] Refaire les paramètres des fonctions, changement des paramètres par défaut qui a impliqué de retravailler chaque exemple et test (notamment des valeurs par défaut qui passe à `NULL`, nécessitent d'être remplie pour les exemples. **+1j**
-* [ ] Réaliser le test unitaire sur le workflow complet, avec les fonctions qui s'enchainent pour de vrai (pas de stockage des variables intermédiaires) **+0.5j**
+* [x] Réaliser le test unitaire sur le workflow complet, avec les fonctions qui s'enchainent pour de vrai (pas de stockage des variables intermédiaires) **+0.5j**
 
 ## L'avenir
 
