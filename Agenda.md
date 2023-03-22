@@ -88,10 +88,10 @@ Delivery: _8 March_
 ✅ Delivery: 9 March
 - Part three "generate output graphs" of flat_main is a function stored, documented and tested
 
-### 🟣 M3.2 - Compare outputs to create proper unit tests
+### ✅⚠️ M3.2 - Compare outputs to create proper unit tests
 
 ⏳ Nb days: 2
-Delivery: 14 March
+Delivery: ~14 March~ 21 March
 
 - Compare outputs of Baptiste, Juliette and Swann to see whats similar and whats different
 	+ Define with Ifremer what is acceptable difference and what is not, to include in unit tests
@@ -99,20 +99,45 @@ Delivery: 14 March
 
 Need to test:
 
-- ✅ Lowres dataset: https://balglave.github.io/FishMap/articles/check_model_reproducibility.html 
-- ✅ highres data: https://github.com/balglave/FishMap/issues/38 
-- [ ] Update of packages: https://github.com/balglave/FishMap/issues/53
+#### ✅ Lowres 
+
+- dataset: https://balglave.github.io/FishMap/articles/check_model_reproducibility.html 
+#### ✅ highres 
+- data: https://github.com/balglave/FishMap/issues/38 
+
+#### ✅⚠️ Update of packages
+
+⏳ Nb days: +1  
+
+- https://github.com/balglave/FishMap/issues/53
     - Includes Update of R
 
-Need to update main function tests accordingly:
+### ✅⚠️ Rewrite storage for quicker tests
 
-- [ ] Explain how to update tests outputs
+#### ✅⚠️ Rewrite unit tests for intermediate storage
+
+⏳ Nb days: +2
 
 Outputs are reproducible, main functions unit tests can be more precise
 
-- [ ] fm_load_data(): Low resolution output only
+- ✅ fm_load_data(): Low resolution output only
 - ✅ fm_fit_model(): Low resolution output only
-- [ ] fm_generate_graphs(): Low resolution output only
+- ✅ fm_generate_graphs(): Low resolution output only
+
+#### ✅⚠️ Create a full workflow test
+
+⏳ Nb days: +0.5  
+
+- All functions tested in a unique workflow, to compensate intermediate storage elsewhere
+
+#### 🟣 Explain how to update tests outputs in a vignette
+
+⏳ Nb days: +0.5
+
+### 🟣 Impact of changing tolerance on function tests 
+
+⏳ Nb days: +0.5
+- Impact of changing tolerance
 
 ### 🟣 M3.3- About a flat by source
 
@@ -128,13 +153,17 @@ Delivery: ~6 March~ 15 March
 - Store function outputs in external folder
 - Edit schematic of the package
 
-##### M3.3.1
+#### ✅⚠️ Impact on re-writting default parameters
+
+⏳  Nb days: +1
+
+##### 🟣 M3.3.1: "data prep"
 ⏳  Nb days: 1
 Delivery: 
 - Part "data prep" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
 - "dev/flat_main.Rmd" now only calls the `fm_load_data()` function directly, and is used for general doc, and full usage unit test.
 
-##### ✅ M3.3.2
+##### ✅ M3.3.2: "fit model"
 ⏳  Nb days: 1
 Delivery: 
 
@@ -153,6 +182,16 @@ Delivery:
 ⏳  Nb days: 2
 
 Please for `fm_fit_model`, find informations about what to test in comment of this closed issue : https://github.com/balglave/FishMap/issues/47
+
+#### ✅ Prepare tests structure to allow future highres
+
+⏳  Nb days: 1
+
+- Define variables and data storage to allow for higher resolution tests
+
+#### Write specific unit tests for higres
+
+⏳  Nb days: 1
 
 ## M4 - Usage tests on a second fish species
 
