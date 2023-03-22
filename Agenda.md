@@ -177,6 +177,10 @@ Delivery:
 - Part "generate output graphs" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
 - "dev/flat_main.Rmd" now only calls the `fm_generate_graphs()` function directly, and is used for general doc, and full usage unit test.
 
+##### Test on loop `create_mesh == "from_data"`
+
+- https://github.com/balglave/FishMap/issues/66#issuecomment-1479311524
+
 ### M3.4 - Deal with high resolution unit tests
 
 ⏳  Nb days: 2
