@@ -31,7 +31,7 @@ Il reste actuellement encore 5 jours de développement. Voici notre proposition 
 * 0.5 jour pour la mise en flat file des fonctions de graphiques
 * 0.5 jour pour la documentation sur la mise à jour des fichiers de test
     + Info sur les raisons de fail des tests unitaires => Numéro de version
-    + Un fichier de config qui indique avec quelle version on a créé les tests
+    + Un fichier de config qui indique avec quelle version on a créé les tests : `Config/FishMap/TMB(INLA)_version` dans DESCRIPTION
 * 0.5 jour pour la restitution
 * 1.5 jour pour implémenter vos retours d'utilisation 
 Qu'est ce qui ne sera pas aborder ?
