@@ -26,20 +26,20 @@
 
 ## L'avenir
 
-Il reste actuellement encore 5 jours de développement. Voici notre proposition pour ces 5 jours :
+Il reste actuellement encore 6 jours de développement. Voici notre proposition pour ces 6 jours :
 
-* 2 jours consacrés à la mise en fonction des sources de script dans les fonctions => `fm_load_data()`
+* 1.5 jours consacrés à la mise en fonction des sources de script dans les fonctions => `fm_load_data()`
 * 0.5 jour pour l'intégration des paramètres de tolérance à `1e-4` dans les `expect_equal()` du `fit_model()`
     + Version minimale dans DESCRIPTION
 * 0.5 jour pour la documentation sur la mise à jour des fichiers de test
     + Info sur les raisons de fail des tests unitaires => Numéro de version
     + Un fichier de config qui indique avec quelle version on a créé les tests : `Config/FishMap/TMB(INLA)_version` dans DESCRIPTION
-* 0.5 jour pour la mise en flat file des fonctions de graphiques
-* 0.5 jour pour la restitution
-* 1.5 jour pour implémenter vos retours d'utilisation 
+* 3 jour pour implémenter vos retours d'utilisation 
 
 Qu'est ce qui ne sera pas abordé ?
 
+* 0.5 jour pour la mise en flat file des fonctions de graphiques
+* 0.5 jour pour la restitution
 * Réparer le CI pour windows (1j)
 * Les tests avec les modèles 'high resolution' (2j)
 * Tester le code sur une autre espèce (mais c'est peut être l'occasion pour vous de le faire) (1j)
