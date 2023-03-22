@@ -25,9 +25,12 @@
 ## L'avenir
 
 Il reste actuellement encore 5 jours de développement. Voici notre proposition pour ces 5 jours :
+* 0.5 jour pour l'intégration des paramètres de tolérance à `1e-4` dans les `expect_equal()`
+    + Version minimale dans DESCRIPTION
 * 2 jours consacrés à la mise en fonction des sources de script dans les fonctions => `fm_load_data()`
 * 0.5 jour pour la mise en flat file des fonctions de graphiques
 * 0.5 jour pour la documentation sur la mise à jour des fichiers de test
+    + Info sur les raisons de fail des tests unitaires => Numéro de version
 * 0.5 jour pour la restitution
 * 1.5 jour pour implémenter vos retours d'utilisation 
 Qu'est ce qui ne sera pas aborder ?
