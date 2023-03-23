@@ -7,6 +7,14 @@
 - 13 March, 16h00 - 17h00 - Point intermédiaire
 - 27 March, 13h30-16h30 - Final delivery
 
+# Emoji Legend
+
+✅ Done
+⚠️ We faced a problem, and took more time than estimated
+⏳ Number of days estimated for a section
+🟣 We are on it at the moment
+🔴 You decided that we will not realise it
+⏸️ You decided it is not mandatory, but nice if we have time
 
 # Steps
 
@@ -185,7 +193,7 @@ Delivery:
 
 - https://github.com/balglave/FishMap/issues/70#issuecomment-1479625265
 
-### M3.4 - Deal with high resolution unit tests
+### ⏸️ M3.4 - Deal with high resolution unit tests
 
 ⏳  Nb days: 2
 
@@ -197,11 +205,11 @@ Please for `fm_fit_model`, find informations about what to test in comment of th
 
 - Define variables and data storage to allow for higher resolution tests
 
-#### Write specific unit tests for higres
+#### ⏸️ Write specific unit tests for higres
 
 ⏳  Nb days: 1
 
-## M4 - Usage tests on a second fish species
+## ⏸️ M4 - Usage tests on a second fish species
 
 ⏳  Nb days: 1
 
@@ -209,7 +217,7 @@ See : https://github.com/balglave/FishMap/tree/client
 
 - Run the main vignette with another species to be sure we did not miss anything
 
-## M5 - Make it run on Windows and MacOS
+## ⏸️ M5 - Make it run on Windows and MacOS
 
 ⏳  Nb days: 1
 _optional_
@@ -217,18 +225,18 @@ _optional_
 - CI fails. Set back the CI with windows and MacOS
 - See: https://github.com/balglave/FishMap/issues/24
 
-## M6 - Make a YAML file for the input parameters 
+## 🔴 M6 - Make a YAML file for the input parameters 
 
 ⏳  Nb days: 0.5j
 
 - First identify the parameters to pull up
 - Structure by category (data, spatial, model) => Ask how to order them
 
-## M7 - Set up a CRON to launch the GitHub Action every month
+## ⏸️ M7 - Set up a CRON to launch the GitHub Action every month
 
 ⏳  Nb days: 0.5j
 
-## M8 - Improve maps creation, and use more recent packages
+## ⏸️ M8 - Improve maps creation, and use more recent packages
 
 :timer_clock: Nb days: 5
 _optional_
@@ -236,7 +244,7 @@ _optional_
 - Move from {raster} to {terra}, and from {sp} to {sf}
 - See: https://github.com/balglave/FishMap/issues/12
 
-## M6 - Create Rmd skeleton to include/present the full analysis
+## 🔴 M6 - Create Rmd skeleton to include/present the full analysis
 
 _optional_
 
