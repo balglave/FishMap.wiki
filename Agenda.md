@@ -9,12 +9,12 @@
 
 # Emoji Legend
 
-✅ Done
-⚠️ We faced a problem, and took more time than estimated
-⏳ Number of days estimated for a section
-🟣 We are on it at the moment
-🔴 You decided that we will not realise it
-⏸️ You decided it is not mandatory, but nice if we have time
+* ✅ Done
+* ⚠️ We faced a problem, and took more time than estimated
+* ⏳ Number of days estimated for a section
+* 🟣 We are on it at the moment
+* 🔴 You decided that we will not realise it
+* ⏸️ You decided it is not mandatory, but nice if we have time
 
 # Steps
 
