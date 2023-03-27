@@ -1,3 +1,127 @@
+# 2023-03-27 - Intermediate Delivery
+
+## Presence
+
+- Sebastien
+- Swann
+- Cervan
+- Juliette
+- Baptiste
+
+## What-s new since 2023-03-13 :
+
+Assessment : 
+
+As explained by Sébastien in his e-mail of 22-03-2023, the structure of the package is finalized. The management of unit tests and usability tests of the package has become flexible.
+
+Nevertheless, in our estimation, we had not taken into account the time to integrate your feedbacks which implies a list of new features less important than what was planned during our intermediate point of March 13th.
+
+Over the last three days, we have concentrated our efforts to deliver a properly structured and tested package. Furthermore, regarding the list previously sent by Sebastien on March 22, we were also able to implement :
+
+- 0.5 day to integrate the 1e-4 tolerance parameters in the expect_equal() of the fit_model()
+- 0.5 day to flat file the graph functions
+
+I propose to give you an overview of the new features: 
+
+- The structure of the package
+    - One flat file per function
+    - The parameters of the functions are correctly defined
+- The unit tests take into account two models and a thumbnail allows to know how to maintain these tests
+- Script sources have been removed
+- Tolerance thresholds are integrated
+
+You can find the updated weekly here : 
+
+https://github.com/balglave/FishMap/wiki/Weekly
+
+### Summary
+
+=> The package installs and works on windows as a user:
+
+We have installed and used the package following the thumbnail: 
+
+```
+thumbnail("user-running-fishmap", package = "FishMap")
+```
+
+With the following versions:
+
+    R 4.2.3
+    INLA/version: 22.12.16
+    TMB/version: 1.9.2  
+
+RAS on the operation and the result of the graph is as follows:
+
+![image](https://user-images.githubusercontent.com/37626302/227980479-f52c2720-9cd1-4619-b689-e560169734e1.png)
+
+## Board tour
+
+- Let's see the board on the "validation" tickets
+https://github.com/users/balglave/projects/1
+
+- Do we delete the original scripts in the package?
+    - we can delete them
+
+- A last minute issue, which we will deal with on April 3rd.
+
+## What's next
+
+### Revoir les : Mission success criteria - customer
+
+- The package can be used by people who don't put their nose in stats
+- The only constraint is that users put their data in the format specified by the package => "data-raw/Solea_solea"
+    - We are happy if it works for another species in the Bay of Biscay
+- If the package succeeds in reproducing the current output, with the current data, by calling `library(FishMap)`, we are happy
+    - Package installed from GitHub on Linux and Windows
+    - No vocation to put it on the CRAN, but as much as possible ready
+- Baptiste and Juliette can take over the development after the delivery (we don't do a disguised training - doc + tests equivalent N2 ThinkR)
+- ThinkR does not have to change geographical area, but the package takes into account that later, we can test other geographical areas
+- In the long run, a high-level function that looks like: `Y ~ cov1 + cov2`
+    - Today, the covariate matrix is done in another project
+    - example: https://www.tidymodels.org/start/models/
+
+### Agenda
+
+We have, on the agenda, a slot for the return of receptions scheduled for 11-04-2023 from 15:30 to 17:00. 
+
+- Is it still good for Juliette, Baptiste and Mathieu? ok, we keep the slot
+
+Then, we will have April 12 and April 13 (morning) to implement and correct the package.
+
+A final delivery is scheduled for April 13 from 3:30 to 5:00 pm.
+
+- Is this still good for you?
+
+In order to make the best use of the remaining time, here is what we propose.
+
+##### Testing the package:
+
+The aim of the next two weeks is to
+
+- Know how to use the package ? install, use and vary the parameters.
+
+- Test the package with the 
+https://balglave.github.io/FishMap/articles/user-running-fishmap.html
+
+- Understand the structure of the package with the different flat files. Modifications are made in these files and nowhere else.
+
+
+- Understand how testing works on the "small" model and read the vignette on how to update unit tests
+https://balglave.github.io/FishMap/articles/dev_how_to_maintain_my_tests_and_examples.html
+
+
+- Testing the package with a new species
+
+- How to handle covariates and the creation of covariate matrices
+
+#### How to open an exit for a good reception
+
+Let's take a look at the next page together:
+
+https://github.com/balglave/FishMap/wiki/How-to-open-an-issue
+
+> There is not much time left after the feedback, we should prioritise. This is the objective of the meeting on 11 April. Let's go and see what already exists: https://github.com/balglave/FishMap/wiki/Agenda
+
 # 2023-03-22 - ThinkR point
 
 ## Bilan précédent
