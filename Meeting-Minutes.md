@@ -41,7 +41,7 @@ https://github.com/balglave/FishMap/wiki/Weekly
 We have installed and used the package following the thumbnail: 
 
 ```
-thumbnail("user-running-fishmap", package = "FishMap")
+vignette("user-running-fishmap", package = "FishMap")
 ```
 
 With the following versions:
