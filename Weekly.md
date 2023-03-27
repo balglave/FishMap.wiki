@@ -1,3 +1,33 @@
+# 2023-03-27
+
+:white_check_mark: Realised and validated
+
+- As dev, I'd like to easily update my expected test outputs: [issue 51 (closed)](https://github.com/balglave/FishMap/issues/51) - @Cervangirard
+-  As dev, I'd like to know the effects of same packages versions on outputs comparison: [issue 53 (closed)](https://github.com/balglave/FishMap/issues/53) - @balglave
+- [load_data] Update unit tests of `fm_fit_model()` to store properly the intermediate outputs: [issue 56 (closed)](https://github.com/balglave/FishMap/issues/56) - @balglave
+- [load_data] Update unit tests of `fm_load_data()` to store properly the intermediate outputs: [issue 55 (closed)](https://github.com/balglave/FishMap/issues/55) - @balglave
+- As user, I'd like to have all parameters possible as entry of the function `fm_fit_model()` correctly documented: [issue 63 (closed)](https://github.com/balglave/FishMap/issues/63) - @balglave
+- As dev, i'd like a complete test for the package: [issue 59 (closed)](https://github.com/balglave/FishMap/issues/59) - @Cervangirard
+- [fm_load_data] As dev, I would like to have a function for executing the code from `domain_mesh_spde.R`: [issue 66 (closed)](https://github.com/balglave/FishMap/issues/66) - @balglave
+
+
+:thumbsup: Realised and to validate
+
+- [fm_load_data] As dev, I would like to have a function for executing the code from `shape_sci_data_st.R`: [issue 70](https://github.com/balglave/FishMap/issues/70) - @balglave
+- As dev, I'd like all unit tests around function `fm_fit_model()` to use tolerance of `1e-4`: [issue 67](https://github.com/balglave/FishMap/issues/67) - @balglave
+- [fm_load_data] As dev, I would like to have a function for executing the code from `shape_vmslogbook_data_st.R`: [issue 73](https://github.com/balglave/FishMap/issues/73) - @balglave
+- As user, I'd like to follow the vignette steps to update my test and examples: [issue 75](https://github.com/balglave/FishMap/issues/75) - @balglave
+- As dev, I'd like my function `fm_generate_graphs()` to have its own flat file: [issue 77](https://github.com/balglave/FishMap/issues/77) - @balglave
+
+
+:seedling: New issues opened
+
+- As dev, I'd like my function `fm_generate_graphs()` to have its own flat file: [issue 77](https://github.com/balglave/FishMap/issues/77) - @balglave
+- As user, I'd like to follow the vignette steps to update my test and examples: [issue 75](https://github.com/balglave/FishMap/issues/75) - @balglave
+- [fm_load_data] As dev, I would like to have a function for executing the code from `shape_vmslogbook_data_st.R`: [issue 73](https://github.com/balglave/FishMap/issues/73) - @balglave
+- [fm_load_data] As dev, I would like to have a function for executing the code from `shape_sci_data_st.R`: [issue 70](https://github.com/balglave/FishMap/issues/70) - @balglave
+- As dev, I'd like all unit tests around function `fm_fit_model()` to use tolerance of `1e-4`: [issue 67](https://github.com/balglave/FishMap/issues/67) - @balglave
+- [fm_load_data] As dev, I would like to have a function for executing the code from `domain_mesh_spde.R`: [issue 66 (closed)](https://github.com/balglave/FishMap/issues/66) - @balglave
 # 2023-03-22
 
 :white_check_mark: Realised and validated
