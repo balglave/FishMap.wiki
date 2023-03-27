@@ -138,16 +138,16 @@ Outputs are reproducible, main functions unit tests can be more precise
 
 - All functions tested in a unique workflow, to compensate intermediate storage elsewhere
 
-#### 🟣 Explain how to update tests outputs in a vignette
+#### ✅ Explain how to update tests outputs in a vignette
 
 ⏳ Nb days: +0.5
 
-### 🟣 Impact of changing tolerance on function tests 
+### ✅ Impact of changing tolerance on function tests 
 
 ⏳ Nb days: +0.5
 - Impact of changing tolerance
 
-### 🟣 M3.3- About a flat by source
+### ✅ M3.3- About a flat by source
 
 ⏳  Nb days: 3
 Delivery: ~6 March~ 15 March
@@ -165,7 +165,7 @@ Delivery: ~6 March~ 15 March
 
 ⏳  Nb days: +1
 
-##### 🟣 M3.3.1: "data prep"
+##### ✅ M3.3.1: "data prep"
 ⏳  Nb days: 1
 Delivery: 
 - Part "data prep" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
@@ -178,18 +178,18 @@ Delivery:
 - Part "fit model" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
 - "dev/flat_main.Rmd" now only calls the `fm_fit_model()` function directly, and is used for general doc, and full usage unit test.
 
-##### M3.3.3
+##### ✅ M3.3.3
 ⏳  Nb days: 1
 Delivery: 
 
 - Part "generate output graphs" has become a proper function documented and tested, in a separate flat file than 'flat_main.Rmd'
 - "dev/flat_main.Rmd" now only calls the `fm_generate_graphs()` function directly, and is used for general doc, and full usage unit test.
 
-##### Test on loop `create_mesh == "from_data"`
+##### ⚠️ Test on loop `create_mesh == "from_data"`
 
 - https://github.com/balglave/FishMap/issues/66#issuecomment-1479311524
 
-##### Test on loop `scientific_observation == "Density"`
+##### ⚠️ Test on loop `scientific_observation == "Density"`
 
 - https://github.com/balglave/FishMap/issues/70#issuecomment-1479625265
 
@@ -244,7 +244,7 @@ _optional_
 - Move from {raster} to {terra}, and from {sp} to {sf}
 - See: https://github.com/balglave/FishMap/issues/12
 
-## 🔴 M6 - Create Rmd skeleton to include/present the full analysis
+## 🔴 M9 - Create Rmd skeleton to include/present the full analysis
 
 _optional_
 
