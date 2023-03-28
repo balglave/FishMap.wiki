@@ -6,7 +6,7 @@ To ensure that the results of your investigations are well presented, you should
 ##### If you find a bug
 
 ```
-[As user, i'd would like title for bug
+[fix] As user, i'd would like title for bug
 
 As user, i'd would like to know if the function fm_fit_model works as expected
 
@@ -29,7 +29,7 @@ To find this bug, you have to :
 ##### If you find typos or documentation unclear
 
 ```
-[As user, I would like to have clearer documentation for fm_fit_model
+[doc] As user, I would like to have clearer documentation for fm_fit_model
 
 As user, I would like to have clearer documentation for fm_fit_model so users will understand how to use it.
 
@@ -52,7 +52,7 @@ Please change all this texts
 ##### If you find that you need a new, essential feature
 
 ```
-[As user, I would like to have this function
+[feat] As user, I would like to have this function
 
 As user, I would like to have this function so that users would not have to...
 
