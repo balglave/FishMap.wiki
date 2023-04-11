@@ -251,3 +251,18 @@ _optional_
 :timer_clock: Nb days: 1
 
 ## Recettage
+
+Ce qui devrait être fait
+
+Swann
+
+- Regarder tout ce qui n'est pas passé en UT, a priori il y a en 2 (boucles)
+- Supprimer les fichiers en trop (squirel)
+- Section sur Rtools et TMB dans le Readme
+- Faire un excalidraw du repo
+
+Cervan :
+
+- Répondre à Juliette sur le ticket
+- Cron
+- tests unitaires sur "big", comparaison sur un sous élément
