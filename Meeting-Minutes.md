@@ -1,3 +1,94 @@
+# 11-04-2023 Recettage FishMap
+
+## Presence
+
+- Mathieu
+- Baptiste
+- Juliette
+- Swann
+- Cervan
+
+## What-s new since 2023-03-27 :
+
+**ThinkR :** 
+
+- Modification des chemins pour prendre en compte des fichiers
+- Mise à jour de la doc avec {testdown}
+
+Vous avez commit dans main :fearful:  :smile: :
+- On peut protéger les branches, ok on protége les branches
+
+
+## Et si on s'arrêtait maintenant ?
+
+Comment cela s'est passé ?
+
+- Bien passé, pas d'erreur. changement dans les chemins RAS.
+- R était mal installé et donc ça peut posé des problème pour la compile. RAS
+- Vignette de base RAS.
+- Les tests passent
+- Section sur Rtools et TMB dans le Readme
+- Marche sur d'autres espèces
+
+Quelle différence par rapport à avant ?
+
+- 20 fois: car le code est plus compact
+
+Quelle sont les pistes d'améliorations ?
+
+- Coverage pas total 100%
+- Compréhension de l'organisation des fichiers (nyc_squirel à supprimer)
+- Mettre en archive les fichiers datés
+- Passer en terra
+
+
+## Recettage
+
+
+Recettage : le client a testé ce que nous avons livré.
+
+
+#### Board tour
+
+- Un seul ticket ouvert pour l'instant : il y a maintenant des tests unitaires
+
+- RAS côté Juliette car pas de problèm
+
+
+## What's next
+
+
+Qu'est qu'il ferait à ce stade que la mission est une réussite ?
+
+- Prioriser les tâches
+
+- Comment la livraison final peut vous satisfaire ?
+
+
+
+
+## Agenda
+
+Une dernière livraison est prévue le 13 avril de 15h30 à 17h.
+- Cela vous convient-il encore ?
+
+Ok
+
+
+### Ce qui devrait être fait
+
+Swann 
+
+- Regarder tout ce qui n'est pas passé en UT, a priori il y a en 2 (boucles)
+- Supprimer les fichiers en trop (squirel)
+- Section sur Rtools et TMB dans le Readme
+- Faire un excalidraw du repo
+
+Cervan : 
+
+- Cron
+- tests unitiares sur "big", comparaison sur un sous
+
 # 2023-03-27 - Intermediate Delivery
 
 ## Presence
