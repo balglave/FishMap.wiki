@@ -86,6 +86,7 @@ Swann
 
 Cervan : 
 
+- Répondre à Juliette sur le ticket
 - Cron
 - tests unitiares sur "big", comparaison sur un sous
 
