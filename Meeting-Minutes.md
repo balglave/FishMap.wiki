@@ -12,83 +12,73 @@
 
 **ThinkR :** 
 
-- Modification des chemins pour prendre en compte des fichiers
-- Mise à jour de la doc avec {testdown}
+- Modification of the paths to take into account files
+- Updated the doc with {testdown}
 
-Vous avez commit dans main :fearful:  :smile: :
-- On peut protéger les branches, ok on protége les branches
+You have commit in main :fearful: :smile: :
+- We can protect the branches, ok we protect the branches
 
+## Why don't we stop now?
 
-## Et si on s'arrêtait maintenant ?
+How did it go?
 
-Comment cela s'est passé ?
+- Fine, no errors. change in paths RAS.
+- R was installed incorrectly and so it can cause problems for the compile. RAS
+- Basic RAS thumbnail.
+- Tests pass
+- Section on Rtools and TMB in the Readme
+- Works on other species
 
-- Bien passé, pas d'erreur. changement dans les chemins RAS.
-- R était mal installé et donc ça peut posé des problème pour la compile. RAS
-- Vignette de base RAS.
-- Les tests passent
-- Section sur Rtools et TMB dans le Readme
-- Marche sur d'autres espèces
+What is the difference compared to before?
 
-Quelle différence par rapport à avant ?
+- 20 times: because the code is more compact
 
-- 20 fois: car le code est plus compact
+What are the areas for improvement?
 
-Quelle sont les pistes d'améliorations ?
-
-- Coverage pas total 100%
-- Compréhension de l'organisation des fichiers (nyc_squirel à supprimer)
-- Mettre en archive les fichiers datés
-- Passer en terra
-
+- Coverage not 100% total
+- Understanding of file organisation (nyc_squirel to be removed)
+- Put dated files in archive
+- Switch to terra
 
 ## Recettage
 
-
-Recettage : le client a testé ce que nous avons livré.
-
+Acceptance: the customer has tested what we have delivered.
 
 #### Board tour
 
-- Un seul ticket ouvert pour l'instant : il y a maintenant des tests unitaires
+- Only one open ticket so far: there are now unit tests
 
-- RAS côté Juliette car pas de problèm
-
+- I'm not sure if it's a good idea to do it again, but it's not.
 
 ## What's next
 
+What would make the mission a success at this stage?
 
-Qu'est qu'il ferait à ce stade que la mission est une réussite ?
+- Prioritise tasks
 
-- Prioriser les tâches
-
-- Comment la livraison final peut vous satisfaire ?
-
-
-
+- How can the final delivery satisfy you?
 
 ## Agenda
 
-Une dernière livraison est prévue le 13 avril de 15h30 à 17h.
-- Cela vous convient-il encore ?
+A final delivery is scheduled for April 13 from 3:30 to 5pm.
+- Is this still convenient for you?
 
 Ok
 
-
-### Ce qui devrait être fait
+### What should be done
 
 Swann 
 
-- Regarder tout ce qui n'est pas passé en UT, a priori il y a en 2 (boucles)
-- Supprimer les fichiers en trop (squirel)
-- Section sur Rtools et TMB dans le Readme
-- Faire un excalidraw du repo
+- Look at everything that hasn't gone through UT, a priori there are 2 of them (loops)
+- Delete excess files (squirel)
+- Section on Rtools and TMB in the readme
+- Make an excalidraw of the repo
 
 Cervan : 
 
-- Répondre à Juliette sur le ticket
+- Reply to Juliette on the ticket
 - Cron
-- tests unitiares sur "big", comparaison sur un sous
+- unitiary tests on "big", comparison on a sub
 
 # 2023-03-27 - Intermediate Delivery
 
