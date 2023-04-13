@@ -250,19 +250,18 @@ _optional_
 
 :timer_clock: Nb days: 1
 
-## Recettage
+## ✅ Recettage
 
-Ce qui devrait être fait
+- ✅ Look at everything that hasn't gone to UT, a priori there are 2 (loops)
+     - A list of available in issue #91
+- ✅ Delete excess files (squirel)
+- ✅ Archive thumbnails
+- ✅ Section on Rtools and TMB in the Readme
+- ✅ Do an excalidraw of the repo
+- ✅ Reply to Juliette on the ticket
+- ✅ Cron
+- ✅ unit tests on "big", comparison on a sub element
 
-Swann
+Additional tasks : 
 
-- Regarder tout ce qui n'est pas passé en UT, a priori il y a en 2 (boucles)
-- Supprimer les fichiers en trop (squirel)
-- Section sur Rtools et TMB dans le Readme
-- Faire un excalidraw du repo
-
-Cervan :
-
-- Répondre à Juliette sur le ticket
-- Cron
-- tests unitaires sur "big", comparaison sur un sous élément
+- ✅ Testing for part of the list #91
