@@ -1,6 +1,6 @@
 # 2023-01-13
 
-1 - :heavy_check_mark: Realised
+:white_check_mark: Realised
 
 - As user, I'd like to follow the vignette steps to update my test and examples: [issue 75 (closed)](https://github.com/balglave/FishMap/issues/75) - @balglave
 - As dev, I'd like my function `fm_generate_graphs()` to have its own flat file: [issue 77 (closed)](https://github.com/balglave/FishMap/issues/77) - @balglave
@@ -17,12 +17,12 @@
 - [test] As dev, I'd like to test the generation of reports and eta plots: [issue 98](https://github.com/balglave/FishMap/issues/98) - @balglave
 
 
-2 - :stop_sign: Blocked
+:stop_sign: Blocked
 
 - [test] As dev, I'd like to know how to improve the test coverage of the package: [issue 91](https://github.com/balglave/FishMap/issues/91) - @dagousket
 
 
-3 - :thumbsup: To validate
+:thumbsup: To validate
 
 - As dev, i'd like to know how to run big model in the CI: [issue 96](https://github.com/balglave/FishMap/issues/96) - @Cervangirard
 - [test] As dev, I'd like to test params of `fm_build_data_params_map()`: [issue 101](https://github.com/balglave/FishMap/issues/101) - @dagousket
@@ -30,7 +30,7 @@
 - [test] As dev, I'd like to test the generation of reports and eta plots: [issue 98](https://github.com/balglave/FishMap/issues/98) - @balglave
 
 
-9 - :seedling: New issues opened
+:seedling: New issues opened
 
 - [test] As dev, I'd like to test params of `fm_build_data_params_map()`: [issue 101](https://github.com/balglave/FishMap/issues/101) - @dagousket
 - [test] As dev, I'd like to test the generation of reports and eta plots: [issue 98](https://github.com/balglave/FishMap/issues/98) - @balglave
