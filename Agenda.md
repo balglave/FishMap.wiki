@@ -250,7 +250,7 @@ _optional_
 
 :timer_clock: Nb days: 1
 
-## ✅ Recettage
+## ✅  Recettage
 
 - ✅ Look at everything that hasn't gone to UT, a priori there are 2 (loops)
      - A list of available in issue #91
