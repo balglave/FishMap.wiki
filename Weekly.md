@@ -1,3 +1,50 @@
+# 2023-01-13
+
+1 - :heavy_check_mark: Realised
+
+- As user, I'd like to follow the vignette steps to update my test and examples: [issue 75 (closed)](https://github.com/balglave/FishMap/issues/75) - @balglave
+- As dev, I'd like my function `fm_generate_graphs()` to have its own flat file: [issue 77 (closed)](https://github.com/balglave/FishMap/issues/77) - @balglave
+- As user, i'd like to have the function `fm_load_data` works with object not a path to a file: [issue 79 (closed)](https://github.com/balglave/FishMap/issues/79) - @balglave
+- [doc] As client, I'd like FishMap to have an hex logo: [issue 80 (closed)](https://github.com/balglave/FishMap/issues/80) - Not assigned
+- As client, i'd like to have the report about the unit tests: [issue 82 (closed)](https://github.com/balglave/FishMap/issues/82) - Not assigned
+- [doc] as user, i would like to heve the readme for examples and reports updated: [issue 87 (closed)](https://github.com/balglave/FishMap/issues/87) - @balglave
+- As dev, I'd like to check low resolution model reproducibility: [issue 89 (closed)](https://github.com/balglave/FishMap/issues/89) - @JCasemajor
+- As dev, i'd like to have the CI running once a month: [issue 90 (closed)](https://github.com/balglave/FishMap/issues/90) - @balglave
+- [test] As dev, i'd like to set up a test for the big model: [issue 93 (closed)](https://github.com/balglave/FishMap/issues/93) - @balglave
+- As dev, i'd like to know how to run big model in the CI: [issue 96](https://github.com/balglave/FishMap/issues/96) - @Cervangirard
+- [test] As dev, I'd like to test params of `fm_build_data_params_map()`: [issue 101](https://github.com/balglave/FishMap/issues/101) - @dagousket
+- [doc] As dev, I'd like to have information on the pkg structure and installation: [issue 94](https://github.com/balglave/FishMap/issues/94) - @balglave
+- [test] As dev, I'd like to test the generation of reports and eta plots: [issue 98](https://github.com/balglave/FishMap/issues/98) - @balglave
+
+
+2 - :stop_sign: Blocked
+
+- [test] As dev, I'd like to know how to improve the test coverage of the package: [issue 91](https://github.com/balglave/FishMap/issues/91) - @dagousket
+
+
+3 - :thumbsup: To validate
+
+- As dev, i'd like to know how to run big model in the CI: [issue 96](https://github.com/balglave/FishMap/issues/96) - @Cervangirard
+- [test] As dev, I'd like to test params of `fm_build_data_params_map()`: [issue 101](https://github.com/balglave/FishMap/issues/101) - @dagousket
+- [doc] As dev, I'd like to have information on the pkg structure and installation: [issue 94](https://github.com/balglave/FishMap/issues/94) - @balglave
+- [test] As dev, I'd like to test the generation of reports and eta plots: [issue 98](https://github.com/balglave/FishMap/issues/98) - @balglave
+
+
+9 - :seedling: New issues opened
+
+- [test] As dev, I'd like to test params of `fm_build_data_params_map()`: [issue 101](https://github.com/balglave/FishMap/issues/101) - @dagousket
+- [test] As dev, I'd like to test the generation of reports and eta plots: [issue 98](https://github.com/balglave/FishMap/issues/98) - @balglave
+- As dev, i'd like to know how to run big model in the CI: [issue 96](https://github.com/balglave/FishMap/issues/96) - @Cervangirard
+- [doc] As dev, I'd like to have information on the pkg structure and installation: [issue 94](https://github.com/balglave/FishMap/issues/94) - @balglave
+- [test] As dev, i'd like to set up a test for the big model: [issue 93 (closed)](https://github.com/balglave/FishMap/issues/93) - @balglave
+- [test] As dev, I'd like to know how to improve the test coverage of the package: [issue 91](https://github.com/balglave/FishMap/issues/91) - @dagousket
+- As dev, i'd like to have the CI running once a month: [issue 90 (closed)](https://github.com/balglave/FishMap/issues/90) - @balglave
+- As dev, I'd like to check low resolution model reproducibility: [issue 89 (closed)](https://github.com/balglave/FishMap/issues/89) - @JCasemajor
+- [doc] as user, i would like to heve the readme for examples and reports updated: [issue 87 (closed)](https://github.com/balglave/FishMap/issues/87) - @balglave
+- As client, i'd like to have the report about the unit tests: [issue 82 (closed)](https://github.com/balglave/FishMap/issues/82) - Not assigned
+- [doc] As client, I'd like FishMap to have an hex logo: [issue 80 (closed)](https://github.com/balglave/FishMap/issues/80) - Not assigned
+- As user, i'd like to have the function `fm_load_data` works with object not a path to a file: [issue 79 (closed)](https://github.com/balglave/FishMap/issues/79) - @balglave
+
 # 2023-03-27
 
 :white_check_mark: Realised and validated
