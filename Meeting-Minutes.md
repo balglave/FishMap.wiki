@@ -1,3 +1,116 @@
+# 2023-04-13 Final FishMap delivery
+
+## Presence
+
+- Sebastien
+- Swann
+- Cervan
+- Juliette
+- Baptiste
+- Mathieu
+
+## What-s new since 2023-04-11 :
+
+
+### Assessment: 
+
+##### what we had to do:
+
+The testing went well. We were able to go through with what we proposed and even a little more for the unit tests.
+
+
+/The Baptiste branch did not pass the CI and therefore the check. We didn't merge it.
+
+Let's take a few minutes to understand why :). 
+
+
+
+### I suggest you take a look at the new features: 
+
+- The doc has been updated
+    - How to launch the "big" model with the CI
+    - The organization scheme is more detailed
+    - TMB and Rtools added in the README
+- CRON is implemented and should run every 12th of each month
+- A list of untested parameters has been created
+    - Let's go to https://github.com/balglave/FishMap/issues/91
+- Unit tests have been added
+    - Tests for the "big" model
+    - Tests for the parmeters
+> We go from a percentage of
+> ![](https://i.imgur.com/336ku4B.png)
+> à
+> ![](https://i.imgur.com/Mpssfdy.png)
+>  
+> and a big tested model!
+
+
+- We cleaned up the excess files
+
+- We cleaned up the repo with a package version, a news file, the branch cleanup and a tag
+
+You can find the weekly update here: 
+
+https://github.com/balglave/FishMap/wiki/Weekly
+
+
+## Board tour
+
+https://github.com/users/balglave/projects/1
+
+## It's over ^^
+
+### The future of the product 
+
+- Juliette uses the package 
+- Have other users
+
+
+- No dev in near future
+- LT, with user feedback and research progress, may be some dev
+
+#### Possible changes
+
+- add funders in the readme and in the DESCRIPTION
+- add quote
+    - https://github.com/statnmap/SDMSelect/
+    - https://github.com/statnmap/SDMSelect/#how-to-cite
+    - https://github.com/statnmap/SDMSelect/blob/master/inst/CITATION
+        - https://r-pkgs.org/misc.html#sec-misc-inst-citation
+        - https://ropensci.org/blog/2021/02/16/package-citation/
+- For carto packages :
+    - https://r-spatial.org/r/2023/04/10/evolution3.html
+
+### Mission success criteria - customer
+
+- The package can be used by people who don't put their nose in stats :white_check_mark: 
+    - There is a documentation
+    - Put links to Baptiste's papers
+    - Add a "Details" section
+
+- The only constraint is that users put their data in the format specified by the package => "data-raw/Solea_solea" :white_check_mark: 
+    - We are happy if it works for another species in the Bay of Biscay
+    - Scripts that prepare the data
+    
+- If the package succeeds in reproducing the current output, with the current data, by calling `library(FishMap)`, we are happy :white_check_mark: 
+    - Package installed from GitHub on Linux and Windows
+    - No vocation to put it on the CRAN, but as much as possible ready
+    - The CI only for linux because we had to make a choice :negative_squared_cross_mark: 
+    
+- Baptiste and Juliette can take over the development after the delivery (we don't do a disguised training - doc + tests equivalent N2 ThinkR) :large_orange_diamond:  
+    - No assurance that good practices are applied
+    - So you have to acquire them
+
+
+- ThinkR does not have to change geographical area, but the package takes into account that later, we can test other geographical areas :white_check_mark: 
+
+- In the long run, a high-level function that looks like: `Y ~ cov1 + cov2` :negative_squared_cross_mark: 
+    - Today, the covariate matrix is done in another project
+    - example: https://www.tidymodels.org/start/models/
+
+### Satisfaction
+
+
 # 11-04-2023 Recettage FishMap
 
 ## Presence
